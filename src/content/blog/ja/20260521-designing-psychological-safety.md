@@ -166,3 +166,4 @@ quadrantChart
 - [真面目さの中に、少しだけ陽気さを置いてみる — 『ユーモアは最強の武器である』を読んで](/HomePage/ja/blog/20260726-humor-is-the-secret-weapon/) — ユーモアが心理的安全性の入口になるという視点
 - [自律性は「与える」ものでもある — 『人を伸ばす力』に学ぶ内発的動機付けの育て方](/HomePage/ja/blog/20260729-power-to-nurture-others/) — 自律性を支える場の設計という視点
 - [自分を「交換可能な道具」と見ていた — 『明日死ぬ 幸福の王子』が変えたチームづくりの前提](/HomePage/ja/blog/20260912-heidegger-finitude-team-building/) — 「ここにいていいんだ」の次に必要なもの
+- [「サムい職場」をどう変えるか — 石井遼介の日本版4因子と現場の実践記録](/HomePage/ja/blog/20261024-psychological-safety-japanese-four-factors/) — 同じテーマを日本版4因子モデルで捉え直した記事

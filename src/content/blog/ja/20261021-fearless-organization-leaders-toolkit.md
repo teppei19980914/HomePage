@@ -55,3 +55,4 @@ VUCA（不安定・不確実・複雑・曖昧）の時代のリーダーは、�
 - [心理的安全性は「仲良しチーム」ではない — 社内勉強会で話した定義と限界](/HomePage/ja/blog/20261015-psychological-safety-internal-seminar-recap/) — リーダーの3基本行動を初めて紹介した記事
 - [心理的安全性は「知っている」だけでは届かない — 理解→設計→実装→再現の4段階](/HomePage/ja/blog/20260521-designing-psychological-safety/) — 「実装」フェーズとツールキットの関係
 - [マネージャの仕事は「答え」ではなく「問い」だった — 『新 問いかけの作法』が教えるチームづくり](/HomePage/ja/blog/20260509-art-of-asking-questions/) — 問いの立て方という視点からの先行記事
+- [「サムい職場」をどう変えるか — 石井遼介の日本版4因子と現場の実践記録](/HomePage/ja/blog/20261024-psychological-safety-japanese-four-factors/) — 日本版モデルで同じテーマを捉え直した続編

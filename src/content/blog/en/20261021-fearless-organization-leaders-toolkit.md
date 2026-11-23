@@ -55,3 +55,4 @@ Leaders in a VUCA world need to offer direction, not answers, which means they t
 - [Psychological Safety Isn't a Friendly Team: Seminar Notes](/HomePage/en/blog/20261015-psychological-safety-internal-seminar-recap/) — the post that first introduced the leader's three basic behaviors
 - [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — how the toolkit maps onto the "implement" stage
 - ["From Funeral to Adventure: A Manager's Real Art of Asking"](/HomePage/en/blog/20260509-art-of-asking-questions/) — an earlier take on the kind of questions that matter
+- [Fixing a Cold Workplace: Japan's Four Factors of Safety](/HomePage/en/blog/20261024-psychological-safety-japanese-four-factors/) — a sequel reframing the same theme through a Japan-specific model

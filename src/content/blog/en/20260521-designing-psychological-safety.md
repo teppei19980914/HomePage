@@ -160,3 +160,4 @@ In a world where technical level no longer differentiates people much, that — 
 - [A little levity inside seriousness: reading Humor, Seriously](/HomePage/en/blog/20260726-humor-is-the-secret-weapon/) — Why humor can be an entry point into psychological safety
 - [Autonomy support runs both ways: reading Why We Do What We Do](/HomePage/en/blog/20260729-power-to-nurture-others/) — Designing a space that supports autonomy
 - [I Was Treating Myself as Replaceable — Heidegger on Building Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — what has to come after "I belong here"
+- [Fixing a Cold Workplace: Japan's Four Factors of Safety](/HomePage/en/blog/20261024-psychological-safety-japanese-four-factors/) — the same theme reframed through a Japan-specific four-factor model
