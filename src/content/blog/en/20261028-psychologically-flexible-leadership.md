@@ -57,6 +57,7 @@ No style is inherently better; good leaders switch between them. The book calls 
 
 ## Related Articles
 
+- [Thank You First: Separating Gratitude From Critique](/HomePage/en/blog/20261031-gratitude-before-feedback/) — the same antecedent-behavior-consequence model, applied to real workshop case studies
 - [Fixing a Cold Workplace: Japan's Four Factors of Safety](/HomePage/en/blog/20261024-psychological-safety-japanese-four-factors/) — the first half of this book, on the four factors and four workplace types
 - [Acceptance Then, Contribution Now — Courage to Be Disliked](/HomePage/en/blog/20261006-courage-to-be-disliked-reread-10-years/) — Adlerian psychology's overlapping idea of accepting what can't be changed
 - [Reading Assertiveness, I Chose to Face My Own Feelings First](/HomePage/en/blog/20260823-assertiveness-facing-my-emotions/) — holding both accepting feelings and speaking candidly

@@ -57,6 +57,7 @@ tags: ["心理的安全性", "石井遼介", "リーダーシップ", "行動分
 
 ## 関連記事
 
+- [「ありがとう」から始めるフィードバック — 感謝と指摘を切り分ける現場の実践記録](/HomePage/ja/blog/20261031-gratitude-before-feedback/) — 同じ「きっかけ→行動→みかえり」モデルを、社内勉強会の実践編として現場の事例で深掘り
 - [「サムい職場」をどう変えるか — 石井遼介の日本版4因子と現場の実践記録](/HomePage/ja/blog/20261024-psychological-safety-japanese-four-factors/) — 同書の前半、4因子と4分類の話
 - [高校生の私は「納得」を、今の私は「貢献」を読んでいた — 『嫌われる勇気』の10年越しの再読](/HomePage/ja/blog/20261006-courage-to-be-disliked-reread-10-years/) — 「変えられないもの」を受け止める視点が重なるアドラー心理学
 - [『アサーティブネス』を読んで、伝え方より自分の感情と向き合うことを選んだ話](/HomePage/ja/blog/20260823-assertiveness-facing-my-emotions/) — 感情を受け止めることと率直に伝えることの両立

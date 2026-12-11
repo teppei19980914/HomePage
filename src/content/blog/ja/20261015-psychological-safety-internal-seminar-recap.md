@@ -37,6 +37,7 @@ tags: ["心理的安全性", "エドモンドソン", "チームビルディン�
 
 ## 関連記事
 
+- [「ありがとう」から始めるフィードバック — 感謝と指摘を切り分ける現場の実践記録](/HomePage/ja/blog/20261031-gratitude-before-feedback/) — この勉強会の続編となる「実践編」
 - [心理的安全性は「知っている」だけでは届かない — 理解→設計→実装→再現の4段階](/HomePage/ja/blog/20260521-designing-psychological-safety/) — 今回の勉強会の土台になった4段階モデル
 - [褒め言葉「良いですね」をやめた理由 — 横ぐし組織とフラットな言葉選び](/HomePage/ja/blog/20261012-replacing-good-with-wonderful/) — 日々の言葉選びという実践面での掘り下げ
 - [真面目さの中に、少しだけ陽気さを置いてみる — 『ユーモアは最強の武器である』を読んで](/HomePage/ja/blog/20260726-humor-is-the-secret-weapon/) — 心理的安全性の入口としてのユーモア
