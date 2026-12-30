@@ -1,6 +1,6 @@
 ---
-title: "Everything Vanished Before I Hit \"y\" — Safety Design for a Self-Built AI Coding Tool"
-description: "I built a vibe-coding tool in Python and Streamlit bridging an internal AI platform with local source code. Here's the safety design behind its auto-merge feature, learned from real near-misses — a careless approval and an AI hallucination."
+title: "Everything Vanished Before I Hit 'y': Safety by Design"
+description: "I built a vibe-coding tool bridging an internal AI platform with local code. Here's the safety design behind auto-merge, learned from two real near-misses."
 date: 2026-08-29
 tags: ["Python", "Streamlit", "AI-Driven Development", "Vibe Coding", "Generative AI"]
 ---
@@ -42,7 +42,7 @@ Vibe coding massively speeds up how fast you can write code — but without a sa
 
 ## Related posts
 
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — real performance data from building alongside AI in a vibe-coding workflow
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — real performance data from building alongside AI in a vibe-coding workflow
 - [Qiita CLI × Claude Code — Automating Article Management](/HomePage/en/blog/20260421-qiita-cli-automation/) — another case of bridging an AI tool with a local environment
 - [How I Went From "Build It, Never Use It" to Shipping Apps at Zero Operating Cost](/HomePage/en/blog/20260427-zero-cost-and-claude-code/) — the encounter with Claude Code that changed how I build
-- [From Plans That Never Survive Contact With Reality to an App You Just Follow — Why I Built Michinari](/HomePage/en/blog/20260831-michinari-story/) — another product built on the same NewtonX platform
+- [From Plans That Never Survive Reality to Michinari](/HomePage/en/blog/20260831-michinari-story/) — another product built on the same NewtonX platform

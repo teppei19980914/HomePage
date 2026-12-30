@@ -1,6 +1,6 @@
 ---
-title: "YumeHashi's Tech Stack and 5 Implementation Challenges Solved by v2.1.0"
-description: "A deep dive into the serverless architecture (Flutter Web + Drift + Riverpod + Firebase) behind YumeHashi, a side project running at zero monthly cost, and 5 real implementation challenges solved with code."
+title: "YumeHashi's Tech Stack and 5 Challenges Solved in v2.1.0"
+description: "A deep dive into YumeHashi's serverless stack — Flutter Web, Drift, Riverpod, Firebase — run at zero cost, and 5 implementation challenges solved."
 date: 2026-04-07
 tags: ["Flutter", "Dart", "Drift", "Riverpod", "Firebase", "Side Project", "AI-Driven Development", "Performance"]
 ---
@@ -97,6 +97,6 @@ App: [YumeHashi](/HomePage/en/product/yumehashi/) (free trial available). Reposi
 
 ## Related Articles
 
-- [From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The rename story and the philosophy behind it
+- [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The rename story and the philosophy behind it
 - [Firestore Free Tier Optimization — 4 Things I Did](/HomePage/en/blog/20260409-yumehashi-cost-optimization/) — gzip compression, debounce, format versioning
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks

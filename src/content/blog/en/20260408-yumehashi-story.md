@@ -1,6 +1,6 @@
 ---
-title: 'From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality'
-description: "The story behind renaming my personal app from YumeLog to YumeHashi, the 3-step design philosophy (write, break down, keep going) for turning dreams into action, and why I keep building despite zero revenue."
+title: 'From "YumeLog" to "YumeHashi": A Bridge to Reality'
+description: "Why I renamed my app from YumeLog to YumeHashi, the 3-step philosophy for turning dreams into action, and why I keep building it despite zero revenue."
 date: 2026-04-08
 tags: ["Side Project", "YumeHashi", "Flutter", "AI-Driven Development", "Essay", "Dreams"]
 featured: true
@@ -92,4 +92,4 @@ And may YumeHashi be a small bridge along the way.
 
 - [YumeHashi's Tech Stack and 5 Implementation Challenges](/HomePage/en/blog/20260407-yumehashi-tech-stack/) — Flutter Web / Drift / Riverpod design decisions
 - [Firestore Free Tier Optimization — 4 Things I Did](/HomePage/en/blog/20260409-yumehashi-cost-optimization/) — Zero-cost operation strategies
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks

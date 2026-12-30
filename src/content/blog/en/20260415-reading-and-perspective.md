@@ -1,6 +1,6 @@
 ---
-title: 'What Reading Gave Me Wasn''t Knowledge — It Was the Habit of Thinking from Multiple Angles'
-description: "The greatest value from reading isn't the volume of knowledge gained, but the ability to interpret things from multiple perspectives. Here's how the self-questioning habit cultivated through reading benefits code reviews and requirements analysis."
+title: 'What Reading Gave Me Wasn''t Knowledge, But a Habit'
+description: "Reading's real value isn't the knowledge gained, but a habit of seeing things from multiple angles — one that now shapes my code reviews and requirements work."
 date: 2026-04-15
 tags: ["Reading", "Self-Analysis", "Self-Growth", "Essay", "Communication"]
 ---
@@ -91,7 +91,7 @@ If you've been telling yourself "I should read more" for months, maybe pick one 
 
 ## Related Articles
 
-- ["No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work](/HomePage/en/blog/20260414-effort-and-luck/) — How a book changed my definition of effort
+- [How "Accumulating Luck" Changed My Idea of Effort](/HomePage/en/blog/20260414-effort-and-luck/) — How a book changed my definition of effort
 - ["Breathing Through the Years" — Janet's Law and Working with Time on Your Side](/HomePage/en/blog/20260413-janets-law-time/) — Habits for keeping the brain active
-- ["Black Box Thinking" — Life Is Too Short to Experience Every Failure Yourself](/HomePage/en/blog/20260419-failure-science/) — The importance of accumulating and analyzing failure
-- [Ending the Kind of Reading You Forget Instantly — How Michinari Turns Logs Into an Asset Without Quotas](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — Turning this view of reading into an app feature
+- ["Black Box Thinking": Life's Too Short to Fail at Everything](/HomePage/en/blog/20260419-failure-science/) — The importance of accumulating and analyzing failure
+- [Ending Reading You Instantly Forget: Michinari's Fix](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — Turning this view of reading into an app feature

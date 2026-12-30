@@ -86,4 +86,4 @@ If "make more money" sits on your todo list right now, you might try rewriting i
 
 ## Related Articles
 
-- ["No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work](/HomePage/en/blog/20260414-effort-and-luck/) — The value of spending time for others
+- [How "Accumulating Luck" Changed My Idea of Effort](/HomePage/en/blog/20260414-effort-and-luck/) — The value of spending time for others

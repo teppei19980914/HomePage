@@ -1,6 +1,6 @@
 ---
-title: "An Hour a Day Was Evaporating — Why I Built Tasukiba, an AI Operations Secretary"
-description: "Six people times ten minutes equals an hour a day, evaporating from meetings just to find a file. Data piles up unused while judgment leans on a few heads. I built Tasukiba, an AI operations secretary, to dissolve that with semantic search across project management and knowledge management."
+title: "An Hour a Day Was Evaporating: Why I Built Tasukiba"
+description: "Six people times ten minutes is an hour a day lost just finding a file. I built Tasukiba, an AI operations secretary, to dissolve that with semantic search."
 date: 2026-05-26
 tags: ["tasukiba", "indie-saas", "knowledge-management", "project-management", "essay"]
 seriesCategory: "origin"
@@ -104,4 +104,4 @@ A. The key is keeping retrospectives (KPT, risks, and issues) in a state where t
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is a business SaaS that **semantically surfaces past project assets** when you need them. Public release: June 1, 2026. See the [product page](/HomePage/en/product/tasukiba/) for the full picture.
+Tasukiba Knowledge Relay is a business SaaS that **semantically surfaces past project assets** when you need them. Public release: June 1, 2026. See the [product page](/HomePage/en/product/tasukiba/) for the full picture. This service was discontinued around August 2026 and is no longer available to try.

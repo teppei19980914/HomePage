@@ -1,6 +1,6 @@
 ---
-title: "Delegate development to Claude — 11 copy-paste prompt patterns for coding, review, and debugging"
-description: "When you hand off development tasks to Claude, what kinds of prompts reliably produce high-quality code? Here are 11 battle-tested patterns I use daily for implementation, review, debugging, refactoring, test generation, and more."
+title: "Delegate Dev to Claude: 11 Prompt Patterns for Coding"
+description: "What prompts reliably get high-quality code from Claude? Here are 11 patterns I use daily for implementation, review, debugging, refactoring, and tests."
 date: 2026-05-01
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "personal project", "learning"]
 ---
@@ -182,6 +182,6 @@ If you only steal one pattern from this list, you might try Pattern 1 (Implement
 
 ## Related posts
 
-- [Never let Claude jump straight into code — the Explore → Plan → Code → Commit workflow](/HomePage/en/blog/20260430-claude-prompt-workflow/) — workflow
-- [Treat Claude like a brilliant new intern — the three principles Anthropic prioritizes](/HomePage/en/blog/20260429-claude-prompt-principles/) — principles
+- [Never Let Claude Jump Straight Into Code: Explore-Plan-Code](/HomePage/en/blog/20260430-claude-prompt-workflow/) — workflow
+- [Treat Claude Like a Brilliant New Intern: 3 Key Principles](/HomePage/en/blog/20260429-claude-prompt-principles/) — principles
 - Reference-grade Qiita version with full prompts: [Qiita profile](https://qiita.com/teppei19980914)

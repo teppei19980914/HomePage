@@ -108,6 +108,6 @@ Nothing flashy. But they do work as **small braking devices** for the part of me
 
 ## Related posts
 
-- [The urge to decide fast is your strength's shadow — Need for Cognitive Closure and the 2-week rule](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) — the sibling concept of binary bias, traced through my own working style
+- [Deciding Fast Is Your Strength's Shadow: Cognitive Closure](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) — the sibling concept of binary bias, traced through my own working style
 - [The fact-based portrait of me — 5 strengths, 5 weaknesses](/HomePage/en/blog/20260510-objective-self-portrait/) — aligning self-evaluation with how others see you; the same ground *Think Again* calls "optimal evaluation"
 - [The gap I had to close wasn't technical — what an external analysis showed me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) — what I noticed when I rethought myself with outside eyes

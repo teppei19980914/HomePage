@@ -1,6 +1,6 @@
 ---
-title: '"No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work'
-description: "I used to believe some efforts are wasted. A single book changed my definition of effort: time spent for others accumulates as luck. Here's how this shift transformed my approach as an engineer."
+title: 'How "Accumulating Luck" Changed My Idea of Effort'
+description: "I used to believe some effort is wasted. One book changed that: time spent for others accumulates as luck, and it changed how I work as an engineer."
 date: 2026-04-14
 tags: ["Career", "Team Building", "Self-Growth", "Essay", "Reading"]
 ---
@@ -101,6 +101,6 @@ If you've been weighing some "should I help, or should I just push my own work?"
 
 ## Related Articles
 
-- ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/) — Communication with awareness of impact on others
-- [INTJ-AS (The Lone Grand Designer) — My Working Style Through Personality Assessment](/HomePage/en/blog/20260411-mbti-intj-working-style/) — How an independent type learned to invest time in others
-- [Don't Bring Motivation to Work — Deliver Consistent Results Through Systems, Like Brushing Your Teeth](/HomePage/en/blog/20260423-motivation-is-not-needed/) — Another take on a sustainable way of working
+- ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/) — Communication with awareness of impact on others
+- [INTJ-AS: My Working Style Through a Personality Test](/HomePage/en/blog/20260411-mbti-intj-working-style/) — How an independent type learned to invest time in others
+- [Don't Bring Motivation to Work — Use Systems Instead](/HomePage/en/blog/20260423-motivation-is-not-needed/) — Another take on a sustainable way of working

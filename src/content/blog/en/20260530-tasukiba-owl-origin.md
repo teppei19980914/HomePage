@@ -1,6 +1,6 @@
 ---
 title: "Meet the Tasuki Owl — Why Tasukiba's Mascot Is an Owl"
-description: "The mascot of Tasukiba, an AI operations secretary, is an owl. Three symbols converge — wisdom (Athena's bird), memory (night vision), protection (guardian) — onto the product's three axes of knowledge management, project management, and security. Here's how the owl became the companion that surfaces related assets by semantic search."
+description: "Tasukiba's mascot is an owl: three symbols — wisdom, memory, protection — mapped onto knowledge management, project management, and security."
 date: 2026-05-30
 tags: ["tasukiba", "mascot", "brand-design", "indie-saas", "product-philosophy"]
 seriesCategory: "brand"
@@ -112,4 +112,4 @@ Next time, the final post of Chapter A: **the Discord community as a "graduation
 
 ## About Tasukiba
 
-The Tasuki Owl appears on the [product page](/HomePage/en/product/tasukiba/) and across the site. You can see how "quiet, watching, not pushy" actually plays out on screen.
+The Tasuki Owl appears on the [product page](/HomePage/en/product/tasukiba/) and across the site. You can see how "quiet, watching, not pushy" actually plays out on screen. This service was discontinued around August 2026 and is no longer available to try.

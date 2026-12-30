@@ -1,6 +1,6 @@
 ---
-title: "Tasukiba, an AI Operations Secretary, Ships Today — Six Months in Review"
-description: "Tasukiba Knowledge Relay launches June 1, 2026: an AI operations secretary for project management and knowledge management that uses semantic search to surface past project knowledge, risks, issues, retrospectives, and notes at project start. Three plans from $0/month, the tech stack, and core features — delivered with launch-day emotion intact."
+title: "Tasukiba Ships Today: Six Months in Review"
+description: "Tasukiba Knowledge Relay launches today: semantic search surfaces past project knowledge, risks, and retrospectives at project start, from $0/month."
 date: 2026-06-01
 tags: ["tasukiba", "release", "business-saas", "nextjs", "indie-saas"]
 seriesCategory: "milestone"
@@ -143,4 +143,4 @@ Tomorrow's post: **the suggestion feature**, screen by screen.
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is a knowledge-centric business SaaS, free to start at $0/month. The [product page](/HomePage/en/product/tasukiba/) has the overview, screens, and plan detail.
+Tasukiba Knowledge Relay is a knowledge-centric business SaaS, free to start at $0/month. The [product page](/HomePage/en/product/tasukiba/) has the overview, screens, and plan detail. This service was discontinued around August 2026 and is no longer available to try.

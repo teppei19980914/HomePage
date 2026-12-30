@@ -1,6 +1,6 @@
 ---
-title: "AI That Implements Without Hesitation — How to Write a 20-Section, 3,500-Line Design Doc"
-description: "Publishing the structure of the design doc that reduced 16 person-days to 2 hours in AI-driven development. The roles and priorities of 20 sections, and the 'must-write' points for each."
+title: "How I Write a 20-Section, 3,500-Line AI Design Doc"
+description: "The structure of the design doc that turned 16 person-days into 2 hours of AI development: the role of each of 20 sections, and what each must include."
 date: 2026-04-26
 tags: ["AI-Driven Development", "Design", "Productivity", "Side Project", "New Programmers"]
 ---
@@ -82,4 +82,4 @@ If your next AI session pauses to ask questions, you might try noting which one 
 ## Related Articles
 
 - [16 Person-Days Done in 2 Hours — Design Doc Completeness Determines Speed](/HomePage/en/blog/20260425-design-doc-speed/) — Why completeness matters
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — AI development performance data
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — AI development performance data

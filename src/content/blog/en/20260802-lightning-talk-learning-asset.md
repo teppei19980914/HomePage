@@ -41,13 +41,13 @@ Self-improvement matters a lot for engineers. But sharing what you learn with th
 
 First, explaining deepens your own understanding, as I just described — the act of trying to speak is itself strong learning.
 
-Second, learning becomes an asset once it's shared. Knowledge inside your head fades no matter what. But turn it into a lightning talk deck, an article, or a note, and it stays — helping future you, and possibly someone else too. Once you put a piece of learning outside yourself, it stops being a fragile memory and becomes something reusable. That's the same idea behind [Why Your Retrospectives (KPT) Don't Stick — Fixing "Write It and Forget It"](/HomePage/en/blog/20260618-retrospective-not-wasted/): a record only becomes an asset when it's built to resurface later, not just written once and buried.
+Second, learning becomes an asset once it's shared. Knowledge inside your head fades no matter what. But turn it into a lightning talk deck, an article, or a note, and it stays — helping future you, and possibly someone else too. Once you put a piece of learning outside yourself, it stops being a fragile memory and becomes something reusable. That's the same idea behind [Why Your Retrospectives (KPT) Don't Stick: A Fix](/HomePage/en/blog/20260618-retrospective-not-wasted/): a record only becomes an asset when it's built to resurface later, not just written once and buried.
 
 ## To anyone who thinks "I'm too embarrassed" or "I have nothing to share"
 
 Maybe you're thinking: speaking in front of people is embarrassing, I don't know enough to present, or I don't even have a topic.
 
-But a lightning talk isn't a stage for polished, complete knowledge — it's a place to share what you learned. A command you discovered today, a bug you hit and how you fixed it, a concept you don't fully understand yet but found interesting — small learnings like these are often exactly what helps someone else. And if you get something wrong, you can just correct it later. Putting something out, getting feedback, fixing it, and making it stronger is the same posture behind ["Black Box Thinking" — Life Is Too Short to Experience Every Failure Yourself](/HomePage/en/blog/20260419-failure-science/): a culture that detects, reports, and reuses failure instead of hiding it.
+But a lightning talk isn't a stage for polished, complete knowledge — it's a place to share what you learned. A command you discovered today, a bug you hit and how you fixed it, a concept you don't fully understand yet but found interesting — small learnings like these are often exactly what helps someone else. And if you get something wrong, you can just correct it later. Putting something out, getting feedback, fixing it, and making it stronger is the same posture behind ["Black Box Thinking": Life's Too Short to Fail at Everything](/HomePage/en/blog/20260419-failure-science/): a culture that detects, reports, and reuses failure instead of hiding it.
 
 ## Three minutes is enough to start
 

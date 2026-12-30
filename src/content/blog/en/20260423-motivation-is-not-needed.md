@@ -1,6 +1,6 @@
 ---
-title: "Don't Bring Motivation to Work — Deliver Consistent Results Through Systems, Like Brushing Your Teeth"
-description: "Motivation-driven action inevitably burns out. Understanding how self-preservation instincts block change, and how systematizing actions like brushing teeth enables consistent output regardless of mood."
+title: "Don't Bring Motivation to Work — Use Systems Instead"
+description: "Motivation-driven action burns out. Self-preservation instincts block change, but systematizing actions like brushing your teeth enables steady output."
 date: 2026-04-23
 tags: ["Career", "Self-Growth", "Productivity", "Essay", "Team Building"]
 ---
@@ -118,6 +118,6 @@ If a habit you wanted has been slipping recently, you might try writing it as a 
 
 ## Related Articles
 
-- ["Essentialism" and "Effortless" — The Two Wheels of What to Do and How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — The philosophy behind systematization
-- ["No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work](/HomePage/en/blog/20260414-effort-and-luck/) — Systematizing actions for others
-- [Autonomy support runs both ways: reading Why We Do What We Do](/HomePage/en/blog/20260729-power-to-nurture-others/) — How the way you engage with people can itself support motivation
+- [Essentialism and Effortless: What to Do, How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — The philosophy behind systematization
+- [How "Accumulating Luck" Changed My Idea of Effort](/HomePage/en/blog/20260414-effort-and-luck/) — Systematizing actions for others
+- [Autonomy Support Runs Both Ways: A Reading Reflection](/HomePage/en/blog/20260729-power-to-nurture-others/) — How the way you engage with people can itself support motivation

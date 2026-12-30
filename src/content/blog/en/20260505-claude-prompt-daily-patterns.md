@@ -1,6 +1,6 @@
 ---
-title: "Claude for life, not just work — 18 patterns for writing, career, emotions, and daily tasks"
-description: "Claude is powerful in non-technical domains too. Here are 18 ready-to-paste prompt patterns for writing, career decisions, emotional support, and everyday tasks — with a developer's real-life examples of each."
+title: "Claude for Life, Not Just Work: 18 Everyday Patterns"
+description: "Claude is powerful outside tech too. Here are 18 ready-to-paste patterns for writing, career decisions, emotional support, and daily tasks, with real examples."
 date: 2026-05-05
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "career", "learning"]
 ---

@@ -107,5 +107,5 @@ If you've ever closed a year and thought, *"that went strangely fast,"* try slip
 
 ## Related Articles
 
-- [INTJ-AS (The Lone Grand Designer) — My Working Style Through Personality Assessment](/HomePage/en/blog/20260411-mbti-intj-working-style/) — Self-analysis from another angle
-- ["Essentialism" and "Effortless" — The Two Wheels of What to Do and How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — Focusing on what's essential in a limited life
+- [INTJ-AS: My Working Style Through a Personality Test](/HomePage/en/blog/20260411-mbti-intj-working-style/) — Self-analysis from another angle
+- [Essentialism and Effortless: What to Do, How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — Focusing on what's essential in a limited life

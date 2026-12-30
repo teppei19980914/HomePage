@@ -1,6 +1,6 @@
 ---
-title: "Treat Claude like a brilliant new intern — the three principles Anthropic prioritizes"
-description: "Anthropic's official prompt engineering guide distills everything down to three principles: the Golden Rule, context-window management, and always providing a way for Claude to verify its own work. Here is what those principles look like in daily practice."
+title: "Treat Claude Like a Brilliant New Intern: 3 Key Principles"
+description: "Anthropic's prompt guide distills everything into three principles — the Golden Rule, context-window management, and letting Claude verify its own work."
 date: 2026-04-29
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "Anthropic", "learning"]
 ---
@@ -85,6 +85,6 @@ This really does move the needle. In my HomePage work I always ask Claude to run
 
 ## Related posts
 
-- [The Claude Code prompt playbook was hiding in the official docs — kicking off a new series](/HomePage/en/blog/20260428-claude-code-prompt-guide/) — series overview
-- [Never let Claude jump straight into code — the Explore → Plan → Code → Commit workflow](/HomePage/en/blog/20260430-claude-prompt-workflow/) — the concrete workflow to take after the three principles
+- [The Claude Code Prompt Playbook Was in the Official Docs](/HomePage/en/blog/20260428-claude-code-prompt-guide/) — series overview
+- [Never Let Claude Jump Straight Into Code: Explore-Plan-Code](/HomePage/en/blog/20260430-claude-prompt-workflow/) — the concrete workflow to take after the three principles
 - Reference-grade Qiita version: [Qiita profile](https://qiita.com/teppei19980914)

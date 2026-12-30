@@ -124,4 +124,4 @@ seriesCategory: "design"
 
 ## たすきば について
 
-たすきば Knowledge Relay は、業務 SaaS と居場所を両立させる新しいタイプのサービスです。 6 つの差別化軸の実装イメージは、 [プロダクトページ](/HomePage/ja/product/tasukiba/) から確認できます。
+たすきば Knowledge Relay は、業務 SaaS と居場所を両立させる新しいタイプのサービスです。 6 つの差別化軸の実装イメージは、 [プロダクトページ](/HomePage/ja/product/tasukiba/) から確認できます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

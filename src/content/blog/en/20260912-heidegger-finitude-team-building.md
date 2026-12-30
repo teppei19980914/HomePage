@@ -1,6 +1,6 @@
 ---
-title: "I Was Treating Myself as Replaceable — Heidegger on Building Teams"
-description: "Heidegger says everything but yourself is equipment — and as cogs in society we treat ourselves that way too. Why finitude must come before psychological safety."
+title: "I Treated Myself as Replaceable: Heidegger on Teams"
+description: "Heidegger says everything but yourself is equipment, and as cogs in society we treat ourselves that way too. Why finitude must come before safety."
 date: 2026-09-12
 tags: ["Reading", "Heidegger", "Psychological Safety", "Team Building", "Essay"]
 ---
@@ -43,6 +43,6 @@ If all I got out of a philosophy book were the slogan "be mindful of death," I'd
 
 ## Related posts
 
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — the team-building notes this post starts from
-- [Ending the Kind of Reading You Forget Instantly — How Michinari Turns Logs Into an Asset Without Quotas](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — the system I used to log this book and generate its completion report
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — the team-building notes this post starts from
+- [Ending Reading You Instantly Forget: Michinari's Fix](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — the system I used to log this book and generate its completion report
 - [Time Is Equal for Everyone, but Never Fair](/HomePage/en/blog/20260811-time-resolution-not-quantity/) — on reframing time as a finite personal budget

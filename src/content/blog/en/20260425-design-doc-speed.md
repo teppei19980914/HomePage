@@ -1,6 +1,6 @@
 ---
-title: "16 Person-Days of Development Done in 2 Hours — Design Doc Completeness Determines Speed"
-description: "In a personal project, AI-driven development completed 16 person-days of work in 2 hours. The biggest factor wasn't AI speed — it was the completeness of the design document that eliminated all decision-making."
+title: "16 Person-Days Done in 2 Hours: Why Design Docs Matter"
+description: "In a personal project, AI did 16 person-days of work in 2 hours. The biggest factor wasn't AI speed — it was a design doc that removed all decisions."
 date: 2026-04-25
 tags: ["AI-Driven Development", "Design", "Productivity", "Side Project", "Essay"]
 ---
@@ -71,5 +71,5 @@ So what exactly do you write to make a "complete" design doc? The next article b
 ## Related Articles
 
 - [AI That Implements Without Hesitation — How to Write a 20-Section Design Doc](/HomePage/en/blog/20260426-design-doc-howto/) — The concrete structure
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — AI development performance data
-- ["Essentialism" and "Effortless" — The Two Wheels of What to Do and How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — The thinking behind "what to do"
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — AI development performance data
+- [Essentialism and Effortless: What to Do, How to Do It](/HomePage/en/blog/20260420-essentialism-effortless/) — The thinking behind "what to do"

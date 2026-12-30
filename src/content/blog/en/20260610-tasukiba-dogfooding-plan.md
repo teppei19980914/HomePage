@@ -1,6 +1,6 @@
 ---
-title: "I Won't Sell a Tool I Don't Use Daily — Dogfooding My AI Operations Secretary"
-description: "Tasukiba, my AI operations secretary, runs on one premise: I'm the first user. From day one, all my day-job project management flows through it. It surfaces past knowledge by semantic search, and I sharpen it in the field every single day. Here's why."
+title: "I Won't Sell a Tool I Don't Use Daily: Dogfooding Tasukiba"
+description: "Tasukiba runs on one premise: I'm the first user. All my day-job project management flows through it, surfacing past knowledge by semantic search, every day."
 date: 2026-06-10
 tags: ["tasukiba", "dogfooding", "product-quality", "indie-saas", "ai-assisted-dev"]
 seriesCategory: "business"
@@ -172,4 +172,4 @@ Tomorrow closes Chapter L, and the series's middle act, with the **"cash cow in 
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is built, and run, as a service I use every day. Try it from the [product page](/HomePage/en/product/tasukiba/).
+Tasukiba Knowledge Relay is built, and run, as a service I use every day. Try it from the [product page](/HomePage/en/product/tasukiba/). This service was discontinued around August 2026 and is no longer available to try.

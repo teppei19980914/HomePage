@@ -1,6 +1,6 @@
 ---
-title: "Thinking 101 — Fluency, Confirmation Bias, and the Opposite Question"
-description: "Reading notes on the Yale intensive lecture-based book Thinking 101. Five concepts that sharpened how I form and test hypotheses at work: fluency-driven overconfidence, why plans are always too optimistic, confirmation bias as a survival strategy, and the surprisingly simple technique of asking the opposite question."
+title: "Thinking 101: Fluency, Bias, and the Opposite Question"
+description: "Reading notes on Thinking 101: concepts that sharpened how I test hypotheses — overconfidence, optimistic plans, confirmation bias, and the opposite question."
 date: 2026-05-16
 tags: ["reading", "confirmation-bias", "metacognition", "hypothesis-testing", "management"]
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce"
-description: "Many people can say psychological safety matters. Few can actually design it into a team, and fewer still can reproduce the same level in a different team. A four-stage model — built on Amy Edmondson's research — for moving from understanding to reproduction, the four leader behaviors that make it concrete, and why psychological safety only works when paired with accountability."
+title: "Psychological Safety: Understand, Design, Reproduce It"
+description: "Many can say psychological safety matters. Few can design it into a team, and fewer can reproduce it elsewhere — a four-stage model for doing exactly that."
 date: 2026-05-21
 tags: ["psychological-safety", "management", "team-building", "1on1", "essay"]
 ---
@@ -154,10 +154,10 @@ In a world where technical level no longer differentiates people much, that — 
 
 ## Related Articles
 
-- [The urge to decide fast is your strength's shadow — Need for Cognitive Closure and the 2-week rule](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) — Three habits for raising the resolution of your own thinking
+- [Deciding Fast Is Your Strength's Shadow: Cognitive Closure](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) — Three habits for raising the resolution of your own thinking
 - [A manager's job is asking, not answering](/HomePage/en/blog/20260509-art-of-asking-questions/) — How to design the questions used inside a 1-on-1
-- [Reading Notes on Reinventing Organizations — Why Pyramids Fail and How to Build a Self-Driven Team](/HomePage/en/blog/20260518-teal-organization/) — Delegation as the layer that sits on top of psychological safety
+- [Reinventing Organizations: Why Pyramids Fail, Teal Works](/HomePage/en/blog/20260518-teal-organization/) — Delegation as the layer that sits on top of psychological safety
 - [A little levity inside seriousness: reading Humor, Seriously](/HomePage/en/blog/20260726-humor-is-the-secret-weapon/) — Why humor can be an entry point into psychological safety
-- [Autonomy support runs both ways: reading Why We Do What We Do](/HomePage/en/blog/20260729-power-to-nurture-others/) — Designing a space that supports autonomy
-- [I Was Treating Myself as Replaceable — Heidegger on Building Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — what has to come after "I belong here"
+- [Autonomy Support Runs Both Ways: A Reading Reflection](/HomePage/en/blog/20260729-power-to-nurture-others/) — Designing a space that supports autonomy
+- [I Treated Myself as Replaceable: Heidegger on Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — what has to come after "I belong here"
 - [Fixing a Cold Workplace: Japan's Four Factors of Safety](/HomePage/en/blog/20261024-psychological-safety-japanese-four-factors/) — the same theme reframed through a Japan-specific four-factor model

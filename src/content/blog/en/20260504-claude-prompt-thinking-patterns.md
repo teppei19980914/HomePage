@@ -1,6 +1,6 @@
 ---
-title: "Claude isn't 'just a coding AI' — 13 prompt patterns for research, learning, and decisions"
-description: "Claude is a powerful partner for research, learning, and decision-making, not only coding. Here are 13 ready-to-paste patterns I use to accelerate my thinking, with personal examples from development and everyday work."
+title: "Claude Isn't Just a Coding AI: 13 Patterns for Thinking"
+description: "Claude is a powerful partner for research, learning, and decisions, not just coding. Here are 13 ready-to-paste patterns, with examples from my own work."
 date: 2026-05-04
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "learning strategy", "growth"]
 ---

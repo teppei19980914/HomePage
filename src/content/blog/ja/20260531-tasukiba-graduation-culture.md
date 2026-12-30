@@ -121,4 +121,4 @@ A 章の最終回として、コミュニティ設計のコアを 3 つに圧縮
 
 ## たすきば について
 
-2026 年 6 月 1 日リリース予定の業務 SaaS、たすきば Knowledge Relay。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からは、サービス概要と Discord 招待計画もご覧いただけます。
+2026 年 6 月 1 日リリース予定の業務 SaaS、たすきば Knowledge Relay。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からは、サービス概要と Discord 招待計画もご覧いただけます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

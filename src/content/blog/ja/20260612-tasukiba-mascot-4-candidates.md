@@ -190,4 +190,4 @@ seriesCategory: "brand"
 
 ## たすきば について
 
-たすきフクロウは、たすきば Knowledge Relay の温度感を担う公式マスコットです。 [プロダクトページ](/HomePage/ja/product/tasukiba/) や記事内に登場する姿をご覧いただけます。
+たすきフクロウは、たすきば Knowledge Relay の温度感を担う公式マスコットです。 [プロダクトページ](/HomePage/ja/product/tasukiba/) や記事内に登場する姿をご覧いただけます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

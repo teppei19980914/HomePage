@@ -1,6 +1,6 @@
 ---
-title: "Starting at $0 — Pricing the AI Operations Secretary Tasukiba, All 3 Plans Open"
-description: "AI operations secretary Tasukiba's three plans (Beginner/Expert/Pro) and usage billing are designed to last, not to maximize profit. Fixed $0/month, the case for free ops, capacity-based usage billing, and self-service cancellation — every pricing decision behind your project management, explained."
+title: "Tasukiba's Pricing: Starting at $0, All 3 Plans Explained"
+description: "Tasukiba's three plans and usage billing are designed to last, not maximize profit: fixed $0/month, capacity-based billing, and self-service cancellation."
 date: 2026-06-03
 tags: ["tasukiba", "ai-operations-secretary", "project-management", "pricing", "indie-saas"]
 seriesCategory: "business"
@@ -113,4 +113,4 @@ Tomorrow closes Chapter B: how "return autonomy to the user" lands at the screen
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay starts at $0/month across all three plans. See the [product page](/HomePage/en/product/tasukiba/) for plan details and the usage-based formula.
+Tasukiba Knowledge Relay starts at $0/month across all three plans. See the [product page](/HomePage/en/product/tasukiba/) for plan details and the usage-based formula. This service was discontinued around August 2026 and is no longer available to try.

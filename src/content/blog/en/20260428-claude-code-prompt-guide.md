@@ -1,6 +1,6 @@
 ---
-title: "The Claude Code prompt playbook was hiding in the official docs — kicking off a new series"
-description: "Starting a series built on Anthropic's Claude Code best practices and the Claude 4 prompt engineering guide. Here's the overview and a quick look at how reading the official docs concretely changed my day-to-day development."
+title: "The Claude Code Prompt Playbook Was in the Official Docs"
+description: "Kicking off a series on Anthropic's Claude Code best practices and prompt guide — an overview of how reading the docs changed my daily work."
 date: 2026-04-28
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "personal project", "learning"]
 ---

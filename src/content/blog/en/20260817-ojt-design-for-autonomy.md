@@ -25,7 +25,7 @@ For the training exercise, I set this goal: "understanding the business context,
 | 4 (Integrate) | Consolidate context, design, and features into one document | Structure → write → mid-review → revise |
 | 5 (Independence) | Explain to stakeholders, trainer present | Rehearse → deliver → reflect |
 
-What stayed consistent across every phase was never leaving "go look into it" or "go read it" as the entire instruction — always pairing a chance to explain with a chance to get feedback. And treating confusion as something to welcome rather than penalize, so the trainee feels safe saying "I don't understand this." That posture echoes what I wrote in [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — turning understanding into something actually implemented.
+What stayed consistent across every phase was never leaving "go look into it" or "go read it" as the entire instruction — always pairing a chance to explain with a chance to get feedback. And treating confusion as something to welcome rather than penalize, so the trainee feels safe saying "I don't understand this." That posture echoes what I wrote in [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — turning understanding into something actually implemented.
 
 ## Reading setbacks through the iceberg model
 
@@ -41,7 +41,7 @@ When a junior colleague stumbles, is the visible mistake the only thing getting 
 | Turn failure into the next step | Treat it as material for reflection, not something to punish |
 | Name growth explicitly | Say "you can do this on your own now," out loud |
 
-"Don't hand over the answer" is, I think, one of the hardest things to hold onto in day-to-day work. The busier you are, the more tempting it is to just say "here's how you do it." Every time I optimize for that moment's efficiency, though, I'm taking away a chance for someone else to think it through themselves — the training forced me to confront that directly. Telling someone "you can do this on your own now" isn't just an evaluation. It's the same practice I described in [Autonomy support runs both ways: reading Why We Do What We Do](/HomePage/en/blog/20260729-power-to-nurture-others/) — how you behave can directly support someone else's sense of competence.
+"Don't hand over the answer" is, I think, one of the hardest things to hold onto in day-to-day work. The busier you are, the more tempting it is to just say "here's how you do it." Every time I optimize for that moment's efficiency, though, I'm taking away a chance for someone else to think it through themselves — the training forced me to confront that directly. Telling someone "you can do this on your own now" isn't just an evaluation. It's the same practice I described in [Autonomy Support Runs Both Ways: A Reading Reflection](/HomePage/en/blog/20260729-power-to-nurture-others/) — how you behave can directly support someone else's sense of competence.
 
 ## Closing thoughts
 
@@ -53,6 +53,6 @@ I cover the actual six-month OJT plan template I built for this in [How to Use a
 
 ## Related Articles
 
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — turning understanding into something a team can actually reproduce
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — turning understanding into something a team can actually reproduce
 - [From Funeral to Adventure: A Manager's Real Art of Asking](/HomePage/en/blog/20260509-art-of-asking-questions/) — asking questions that draw out someone's own understanding
-- [Autonomy support runs both ways: reading Why We Do What We Do](/HomePage/en/blog/20260729-power-to-nurture-others/) — how your own behavior can nurture someone else's sense of competence
+- [Autonomy Support Runs Both Ways: A Reading Reflection](/HomePage/en/blog/20260729-power-to-nurture-others/) — how your own behavior can nurture someone else's sense of competence

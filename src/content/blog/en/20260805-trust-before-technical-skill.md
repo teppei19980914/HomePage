@@ -33,7 +33,7 @@ Staying honest in ordinary, low-stakes moments isn't hard. The real test comes w
 
 So what does being honest actually look like in practice? Say "I don't know" when you don't. Say "I made a mistake" when you did. Raise a delay before it becomes a surprise. These can look like weakness, but it's the opposite — the people who can do this are the stronger ones, because they surface problems early, and problems are always cheaper to fix the earlier they're caught. That's true of systems and of relationships alike.
 
-This ability to share uncomfortable things without hiding them connects directly to what I wrote in [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/): being able to voice a mistake or a nagging doubt, without being punished disproportionately for saying it, is what makes a team healthy. Integrity isn't only a personal virtue — it shapes the health of how a team operates. As I explored in ["Black Box Thinking" — Life Is Too Short to Experience Every Failure Yourself](/HomePage/en/blog/20260419-failure-science/), teams that can detect, report, and actually use their failures are the ones that stop repeating them.
+This ability to share uncomfortable things without hiding them connects directly to what I wrote in [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/): being able to voice a mistake or a nagging doubt, without being punished disproportionately for saying it, is what makes a team healthy. Integrity isn't only a personal virtue — it shapes the health of how a team operates. As I explored in ["Black Box Thinking": Life's Too Short to Fail at Everything](/HomePage/en/blog/20260419-failure-science/), teams that can detect, report, and actually use their failures are the ones that stop repeating them.
 
 ## Defining honesty as small, concrete actions
 
@@ -45,7 +45,7 @@ This ability to share uncomfortable things without hiding them connects directly
 - Don't shade the truth to protect yourself
 - Pass along inconvenient information when it matters
 
-Made concrete like this, integrity becomes something you can actually act on. It isn't one big, defining act — it's **the accumulation of small choices, made daily.** That accumulation shares its roots with what I wrote in ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/): treating the words you say as something that carries weight, not something to toss out lightly.
+Made concrete like this, integrity becomes something you can actually act on. It isn't one big, defining act — it's **the accumulation of small choices, made daily.** That accumulation shares its roots with what I wrote in ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/): treating the words you say as something that carries weight, not something to toss out lightly.
 
 ## Closing thoughts
 

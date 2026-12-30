@@ -1,7 +1,7 @@
 ---
-title: "INTJ-AS (The Lone Grand Designer) — My Working Style Through Personality Assessment"
+title: "INTJ-AS: My Working Style Through a Personality Test"
 date: 2026-04-11
-description: "My extended MBTI (64-type) result is INTJ-AS. I've articulated my communication style, team behavior, and growth areas as self-disclosure for future collaborators."
+description: "My extended MBTI (64-type) result is INTJ-AS. I lay out my communication style, team behavior, and growth areas as self-disclosure for future collaborators."
 tags: ["Self-Analysis", "MBTI", "Team Building", "Communication", "Essay"]
 ---
 
@@ -88,6 +88,6 @@ If you've ever been on the receiving end of a confusing new teammate, you might 
 
 ## Related Articles
 
-- [I Launched My Homepage — Consolidating Scattered Information into One Place](/HomePage/en/blog/20260406-hello-world/) — Why I built this site
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — The INTJ obsession with efficiency, in practice
-- ["No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work](/HomePage/en/blog/20260414-effort-and-luck/) — The self-contained INTJ confronting "investment in others" as a separate axis
+- [I Launched My Personal Homepage With Astro and AI](/HomePage/en/blog/20260406-hello-world/) — Why I built this site
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — The INTJ obsession with efficiency, in practice
+- [How "Accumulating Luck" Changed My Idea of Effort](/HomePage/en/blog/20260414-effort-and-luck/) — The self-contained INTJ confronting "investment in others" as a separate axis

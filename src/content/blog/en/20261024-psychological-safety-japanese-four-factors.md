@@ -64,6 +64,6 @@ Of course, pushing too hard or too fast risks a flat rejection from people who'v
 
 - [Not Silent, Unable to Speak: Lessons from the VW Scandal](/HomePage/en/blog/20261018-fearless-organization-cannot-speak-up/) — interpersonal risk as Edmondson originally framed it
 - [Failure Is Expected: A Leader's Toolkit for Safety](/HomePage/en/blog/20261021-fearless-organization-leaders-toolkit/) — the leader's nine duties, a complementary angle
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — concrete tactics for the "implement" stage
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — concrete tactics for the "implement" stage
 - [Trust Comes Before Technical Skill for Engineers](/HomePage/en/blog/20260805-trust-before-technical-skill/) — the foundation of "helping" in a client relationship
-- [Ending the Kind of Reading You Forget Instantly — How Michinari Turns Logs Into an Asset Without Quotas](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — the app behind these reading notes
+- [Ending Reading You Instantly Forget: Michinari's Fix](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — the app behind these reading notes

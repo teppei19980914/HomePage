@@ -1,6 +1,6 @@
 ---
-title: "Claude Code-only features — Skills, Subagents, Hooks, Plan Mode explained"
-description: "Claude Code has features the Web and API versions don't. This post organizes the most important ones — Skills, Subagents, Hooks, Plan Mode, Auto Mode — and shows how I combine them in my personal projects."
+title: "Claude Code-Only Features: Skills, Hooks, and Plan Mode"
+description: "Claude Code has features the Web and API versions don't. I organize the key ones — Skills, Subagents, Hooks, Plan Mode, Auto Mode — and how I combine them."
 date: 2026-05-03
 tags: ["Claude Code", "AI-driven development", "Skills", "Subagents", "learning"]
 ---

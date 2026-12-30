@@ -38,5 +38,5 @@ The template is a starting point, nothing more. Hold onto the core idea from [OJ
 ## Related Articles
 
 - [OJT Isn't Teaching — It's Designing a Path to Autonomy](/HomePage/en/blog/20260817-ojt-design-for-autonomy/) — the thinking behind this template
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — a four-stage model for turning understanding into practice
-- [Why Your Retrospectives (KPT) Don't Stick — Fixing "Write It and Forget It"](/HomePage/en/blog/20260618-retrospective-not-wasted/) — building records that resurface instead of getting buried
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — a four-stage model for turning understanding into practice
+- [Why Your Retrospectives (KPT) Don't Stick: A Fix](/HomePage/en/blog/20260618-retrospective-not-wasted/) — building records that resurface instead of getting buried

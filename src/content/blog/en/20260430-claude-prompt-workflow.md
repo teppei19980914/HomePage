@@ -1,6 +1,6 @@
 ---
-title: "Never let Claude jump straight into code — the Explore → Plan → Code → Commit workflow"
-description: "The Claude Code official best practices recommend a four-stage workflow: Explore, Plan, Code, Commit. Here's why skipping Plan Mode produces 'correct solutions to the wrong problem', and how the discipline has saved me hours in practice."
+title: "Never Let Claude Jump Straight Into Code: Explore-Plan-Code"
+description: "Claude Code's best practices recommend Explore, Plan, Code, Commit. Here's why skipping Plan Mode produces 'correct answers to the wrong problem.'"
 date: 2026-04-30
 tags: ["Claude Code", "AI-driven development", "workflow", "prompt engineering", "learning"]
 ---
@@ -99,6 +99,6 @@ The quality of the plan depends on the quality of the Explore-stage context:
 
 ## Related posts
 
-- [Treat Claude like a brilliant new intern — the three principles Anthropic prioritizes](/HomePage/en/blog/20260429-claude-prompt-principles/) — principles
-- [The Claude Code prompt playbook was hiding in the official docs — kicking off a new series](/HomePage/en/blog/20260428-claude-code-prompt-guide/) — series overview
+- [Treat Claude Like a Brilliant New Intern: 3 Key Principles](/HomePage/en/blog/20260429-claude-prompt-principles/) — principles
+- [The Claude Code Prompt Playbook Was in the Official Docs](/HomePage/en/blog/20260428-claude-code-prompt-guide/) — series overview
 - Reference-grade Qiita version: [Qiita profile](https://qiita.com/teppei19980914)

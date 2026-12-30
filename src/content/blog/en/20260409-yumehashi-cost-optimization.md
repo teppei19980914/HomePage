@@ -1,6 +1,6 @@
 ---
-title: "YumeHashi v2.1.0 — 4 Things I Did to Stretch Firestore's Free Tier"
-description: "Running my Flutter Web app YumeHashi at zero monthly cost, I implemented 4 cost optimization measures in v2.1.0 — gzip compression, extended debounce, compact JSON, and size monitoring — to delay exceeding Firestore's free tier."
+title: "YumeHashi v2.1.0 — 4 Ways I Stretched Firestore's Free Tier"
+description: "Running YumeHashi at zero cost, I shipped 4 optimizations in v2.1.0 — gzip, longer debounce, compact JSON, size monitoring — to delay the free-tier limit."
 date: 2026-04-09
 tags: ["Flutter", "Firestore", "Side Project", "Cost Optimization", "gzip", "Dart"]
 ---
@@ -107,5 +107,5 @@ Repository: [GitHub Repository](https://github.com/teppei19980914/YumeHashi)
 ## Related Articles
 
 - [YumeHashi's Tech Stack and 5 Implementation Challenges](/HomePage/en/blog/20260407-yumehashi-tech-stack/) — Startup speed, data growth, CI race conditions
-- [From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The philosophy behind the app
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks
+- [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The philosophy behind the app
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — Building an app in 3 weeks

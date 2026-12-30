@@ -1,6 +1,6 @@
 ---
 title: "Invoicing System Build-Out on Power Platform"
-description: "DX initiative for an invoicing system using Power Apps / Power Automate / Dataverse. Earned trust led to a role promotion from PG to PL and a contract extension."
+description: "DX initiative for an invoicing system using Power Apps / Power Automate / Dataverse. Earned trust led to a promotion from PG to PL and a contract extension."
 period: "May 2025 - present"
 role: "PL / TL / PG"
 company: "Company C"

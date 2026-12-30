@@ -1,6 +1,6 @@
 ---
-title: 'One For All — How the AI Operations Secretary Tasukiba Designs Out Hidden Failure'
-description: "Failure on AI operations secretary Tasukiba lands with me, not the member. Every report gets a heartfelt 'thank you for reporting.' We replace the urge to hide with a culture where reporting gets you help — the One For All team culture, blame-less postmortems, and day-job-first norms, in detail."
+title: 'One For All: How Tasukiba Designs Out Hidden Failure'
+description: "Failure on Tasukiba lands with me, not the team. Every report gets a heartfelt thank-you — replacing the urge to hide with a culture where reporting helps."
 date: 2026-06-07
 tags: ["tasukiba", "ai-operations-secretary", "team-culture", "psychological-safety", "indie-saas"]
 seriesCategory: "team"
@@ -180,4 +180,4 @@ Tomorrow closes Chapter K: **two scenarios — monetization within two years, or
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay walks service-building and organizational culture in parallel. See the [product page](/HomePage/en/product/tasukiba/) for the current state and how to join.
+Tasukiba Knowledge Relay walks service-building and organizational culture in parallel. See the [product page](/HomePage/en/product/tasukiba/) for the current state and how to join. This service was discontinued around August 2026 and is no longer available to try.

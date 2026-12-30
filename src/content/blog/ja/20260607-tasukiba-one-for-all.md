@@ -186,4 +186,4 @@ seriesCategory: "team"
 
 ## たすきば について
 
-たすきば Knowledge Relay は、サービスと組織文化の両方を実証していくプロジェクトです。 [プロダクトページ](/HomePage/ja/product/tasukiba/) では、サービスの現在地と参加方法をご案内しています。
+たすきば Knowledge Relay は、サービスと組織文化の両方を実証していくプロジェクトです。 [プロダクトページ](/HomePage/ja/product/tasukiba/) では、サービスの現在地と参加方法をご案内しています。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

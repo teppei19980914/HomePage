@@ -1,6 +1,6 @@
 ---
-title: "One Week After Release — AI Operations Secretary Tasukiba's Phase 2/3 Roadmap"
-description: "The June 1, 2026 release of AI operations secretary Tasukiba shipped all three signature features — suggestions, chat semantic search, and the 'Why?' feature. Phase 2 brings Stripe live billing and dogfooding feedback; Phase 3 brings multilingual support and a public API. The roadmap for strengthening your project management, shared one week in."
+title: "One Week After Release: Tasukiba's Phase 2/3 Roadmap"
+description: "Tasukiba's June 1 release shipped suggestions, chat search, and 'Why?'. Phase 2 brings Stripe billing; Phase 3 brings multilingual support and a public API."
 date: 2026-06-09
 tags: ["tasukiba", "ai-operations-secretary", "project-management", "roadmap", "semantic-search"]
 seriesCategory: "business"
@@ -178,4 +178,4 @@ Tomorrow: **Dogfooding plan — using my own service on my own projects**. The c
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay keeps expanding after Phase 1. See the [product page](/HomePage/en/product/tasukiba/) for the current feature set and roadmap.
+Tasukiba Knowledge Relay keeps expanding after Phase 1. See the [product page](/HomePage/en/product/tasukiba/) for the current feature set and roadmap. This service was discontinued around August 2026 and is no longer available to try.

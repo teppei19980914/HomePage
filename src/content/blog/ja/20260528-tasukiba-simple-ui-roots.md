@@ -134,4 +134,4 @@ seriesCategory: "design"
 
 ## たすきば について
 
-たすきば Knowledge Relay の UI 設計は、引き算の美学で貫いています。 [プロダクトページ](/HomePage/ja/product/tasukiba/) では、実際の画面イメージとともに「整った UI」の温度感をご確認いただけます。
+たすきば Knowledge Relay の UI 設計は、引き算の美学で貫いています。 [プロダクトページ](/HomePage/ja/product/tasukiba/) では、実際の画面イメージとともに「整った UI」の温度感をご確認いただけます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

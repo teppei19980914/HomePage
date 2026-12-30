@@ -48,6 +48,6 @@ The book didn't change. I did. I think that's exactly why it's worth rereading t
 ## Related Articles
 
 - ["Only I protect me" — how The Courage to Be Disliked handed me back the steering wheel](/HomePage/en/blog/20260522-courage-to-be-disliked-teleology/) — Part 1 of the series: teleology and resolve
-- [The day I stopped trying to move other people — Adler's separation of tasks, finally landing](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — The practice this post builds on
-- [I Was Treating Myself as Replaceable — Heidegger on Building Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — Another reading note that reframes team-building around irreplaceability
-- [Ending the Kind of Reading You Forget Instantly — How Michinari Turns Logs Into an Asset Without Quotas](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — The reading-log feature I used for this reread
+- [The Day I Stopped Trying to Move Other People: Adler](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — The practice this post builds on
+- [I Treated Myself as Replaceable: Heidegger on Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — Another reading note that reframes team-building around irreplaceability
+- [Ending Reading You Instantly Forget: Michinari's Fix](/HomePage/en/blog/20260906-michinari-reading-as-asset/) — The reading-log feature I used for this reread

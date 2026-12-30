@@ -1,6 +1,6 @@
 ---
-title: "Graduation, Not Leaving — Why Tasukiba, an AI Operations Secretary, Chose Discord"
-description: "Why I picked Discord over Slack for the community around Tasukiba, an AI operations secretary, and why I call leaving 'graduating.' A lower exit barrier makes a place more comfortable to stay — a design call that runs continuous with the psychological safety project management teams need."
+title: "Graduation, Not Leaving: Why Tasukiba Chose Discord"
+description: "Why I picked Discord over Slack for Tasukiba's community, and why I call leaving 'graduating' — a lower exit barrier that makes staying more comfortable."
 date: 2026-05-31
 tags: ["tasukiba", "discord", "community-design", "psychological-safety", "indie-saas"]
 seriesCategory: "team"
@@ -121,4 +121,4 @@ Chapter A (origin and philosophy) is now done — six posts. Chapter B starts ne
 
 ## About Tasukiba
 
-Public release: June 1, 2026. The [product page](/HomePage/en/product/tasukiba/) covers the service overview and the Discord invite plan.
+Public release: June 1, 2026. The [product page](/HomePage/en/product/tasukiba/) covers the service overview and the Discord invite plan. This service was discontinued around August 2026 and is no longer available to try.

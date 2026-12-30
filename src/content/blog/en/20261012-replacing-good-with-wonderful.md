@@ -1,6 +1,6 @@
 ---
 title: "Why I Stopped Saying 'Good Idea' — Words for a Flat Team"
-description: "I noticed that praise like 'good idea' quietly carries a sense of hierarchy, so I stopped using it. Drawing on a moment as a team lead, I explain why I now say 'wonderful' and 'thank you' instead, backed by reciprocity and framing effects."
+description: "I noticed praise like 'good idea' quietly carries hierarchy, so I stopped using it. Why I now say 'wonderful' and 'thank you' instead, as a team lead."
 date: 2026-10-12
 tags: ["psychological safety", "organizational design", "management", "communication", "essay"]
 ---
@@ -47,7 +47,7 @@ Culture doesn't change through one person's effort alone. That's exactly why I h
 
 ## Related Articles
 
-- [Reading Notes on Reinventing Organizations — Why Pyramids Fail and How to Build a Self-Driven Team](/HomePage/en/blog/20260518-teal-organization/) — the reading that shaped my idea of a flat, cross-functional team
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — on how "being evaluated" can itself erode safety
-- ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/) — an earlier post on choosing words carefully
-- [From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality](/HomePage/en/blog/20260408-yumehashi-story/) — the origin of the project behind my wish for a society where people can speak their dreams
+- [Reinventing Organizations: Why Pyramids Fail, Teal Works](/HomePage/en/blog/20260518-teal-organization/) — the reading that shaped my idea of a flat, cross-functional team
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — on how "being evaluated" can itself erode safety
+- ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/) — an earlier post on choosing words carefully
+- [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/) — the origin of the project behind my wish for a society where people can speak their dreams

@@ -1,6 +1,6 @@
 ---
-title: "Empathy as the Hiring Filter — Building the AI Operations Secretary Tasukiba With Me"
-description: "The hiring filter for AI operations secretary Tasukiba isn't technical skill, it's empathy. Values alignment on three axes (purpose, target, method) comes first: can you share the belief in reshaping project management with semantic search? Why I weight empathy differently for known people vs outside applicants, written honestly."
+title: "Empathy as the Hiring Filter for Building Tasukiba"
+description: "Tasukiba's hiring filter isn't skill, it's empathy: values alignment on purpose, target, and method comes first, weighted for known people vs outsiders."
 date: 2026-06-05
 tags: ["tasukiba", "ai-operations-secretary", "hiring", "indie-saas", "team-building"]
 seriesCategory: "team"
@@ -169,4 +169,4 @@ Tomorrow: the philosophy of how the team is run — **the equal-founders model a
 
 ## About Tasukiba
 
-Details on co-developer recruiting are on the [product page](/HomePage/en/product/tasukiba/). Discord invite goes live in stages around release.
+Details on co-developer recruiting are on the [product page](/HomePage/en/product/tasukiba/). Discord invite goes live in stages around release. This service was discontinued around August 2026 and is no longer available to try.

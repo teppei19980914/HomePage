@@ -1,6 +1,6 @@
 ---
 title: "Power Platform を使った請求書発行システムの構築"
-description: "Power Apps / Power Automate / Dataverse を活用した請求書発行システムの DX 推進。信頼獲得により PG から PL への役割昇格を実現し、短期契約の延長にも成功しました。"
+description: "Power Apps / Power Automate / Dataverseを活用した請求書発行システムのDX推進。8名規模のプロジェクトで信頼獲得によりPGからPLへの役割昇格を実現し、短期契約から延長を勝ち取り、ユーザー折衝も任されるようになりました。"
 period: "2025年5月 - 現在"
 role: "PL / TL / PG"
 company: "C社"

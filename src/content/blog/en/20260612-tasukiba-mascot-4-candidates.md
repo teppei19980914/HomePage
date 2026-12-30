@@ -1,6 +1,6 @@
 ---
-title: "Why the Tasuki Owl Won — Scoring 4 Mascot Candidates on 3 Axes"
-description: "The Tasuki Owl is the face of Tasukiba, my AI operations secretary. Owl, lighthouse, open book, abstract geometric — four candidates scored on knowledge management, project management, and security. Only the owl hit top marks on all three. Why navy blue won."
+title: "Why the Tasuki Owl Won: Scoring 4 Mascot Candidates"
+description: "The Tasuki Owl is Tasukiba's face. Owl, lighthouse, open book, geometric shape — four candidates scored on knowledge, project management, and security."
 date: 2026-06-12
 tags: ["tasukiba", "mascot", "brand-selection", "design-decision", "indie-saas"]
 seriesCategory: "brand"
@@ -186,4 +186,4 @@ Tomorrow: the three master images (general / chat / SNS) and how they're used di
 
 ## About Tasukiba
 
-The Tasuki Owl carries Tasukiba's temperature. See the [product page](/HomePage/en/product/tasukiba/) and the rest of the site for the owl in context.
+The Tasuki Owl carries Tasukiba's temperature. See the [product page](/HomePage/en/product/tasukiba/) and the rest of the site for the owl in context. This service was discontinued around August 2026 and is no longer available to try.

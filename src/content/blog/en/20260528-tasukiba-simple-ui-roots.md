@@ -1,6 +1,6 @@
 ---
 title: "Tasukiba's Tidy UI — Roots in a High-School Notebook"
-description: "Tasukiba, an AI operations secretary, has a UI built on one belief: things belong where they belong. The root traces back to a high-school notebook redesigned for the reader every term — a habit that, twenty years later, shapes how project management and knowledge management feel on screen. Told as five definitions."
+description: "Tasukiba's UI rests on one belief: things belong where they belong — a habit traced to a notebook I redesigned every term, told in five definitions."
 date: 2026-05-28
 tags: ["tasukiba", "ui-design", "design-philosophy", "indie-saas", "essay"]
 seriesCategory: "design"
@@ -132,4 +132,4 @@ Next time: where Tasukiba stands in the market, articulated as **six axes of dif
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay's UI is held together by the math of subtraction. See the [product page](/HomePage/en/product/tasukiba/) for actual screens and the felt sense of "tidy."
+Tasukiba Knowledge Relay's UI is held together by the math of subtraction. See the [product page](/HomePage/en/product/tasukiba/) for actual screens and the felt sense of "tidy." This service was discontinued around August 2026 and is no longer available to try.

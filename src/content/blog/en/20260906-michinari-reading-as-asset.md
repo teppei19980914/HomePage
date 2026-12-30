@@ -1,11 +1,11 @@
 ---
-title: "Ending the Kind of Reading You Forget Instantly — How Michinari Turns Logs Into an Asset Without Quotas"
-description: "You read a book but forget the content, with no sense that the time you spent is adding up to anything. Michinari's reading feature logs entries with no page-count requirement and no quota, has AI surface connections across past entries, and generates a summary-and-insight report when you finish."
+title: "Ending Reading You Instantly Forget: Michinari's Fix"
+description: "You read a book but forget it, with no sense the time added up to anything. Michinari logs entries with no quota and surfaces connections across them."
 date: 2026-09-06
 tags: ["Reading Log", "Michinari", "Side Project", "Study Management", "AI-Driven Development"]
 ---
 
-You read a book, and before long you've forgotten the content. As I wrote in [What Reading Gave Me Wasn't Knowledge — It Was the Habit of Thinking from Multiple Angles](/HomePage/en/blog/20260415-reading-and-perspective/), I don't think the value of reading comes down to knowledge alone. Still, the feeling that "I know I read it, but nothing seems to have stuck" is one I've carried for a long time. The reading feature in [Michinari](/HomePage/en/blog/20260831-michinari-story/), my side-project app, is one answer to that feeling.
+You read a book, and before long you've forgotten the content. As I wrote in [What Reading Gave Me Wasn't Knowledge, But a Habit](/HomePage/en/blog/20260415-reading-and-perspective/), I don't think the value of reading comes down to knowledge alone. Still, the feeling that "I know I read it, but nothing seems to have stuck" is one I've carried for a long time. The reading feature in [Michinari](/HomePage/en/blog/20260831-michinari-story/), my side-project app, is one answer to that feeling.
 
 ## Logging with no quota attached
 
@@ -33,7 +33,7 @@ I don't think a reading log should be managed by quota — it only becomes an as
 
 ## Related posts
 
-- [From Plans That Never Survive Contact With Reality to an App You Just Follow — Why I Built Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy
-- [What Reading Gave Me Wasn't Knowledge — It Was the Habit of Thinking from Multiple Angles](/HomePage/en/blog/20260415-reading-and-perspective/) — an essay on what reading really gives you
+- [From Plans That Never Survive Reality to Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy
+- [What Reading Gave Me Wasn't Knowledge, But a Habit](/HomePage/en/blog/20260415-reading-and-perspective/) — an essay on what reading really gives you
 - [The 1.01 Rule: What It Means to End Today at Your Best](/HomePage/en/blog/20260814-daily-one-percent-growth/) — accumulating small logs over time
-- [I Was Treating Myself as Replaceable — Heidegger on Building Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — a book I actually read through using this reading log feature
+- [I Treated Myself as Replaceable: Heidegger on Teams](/HomePage/en/blog/20260912-heidegger-finitude-team-building/) — a book I actually read through using this reading log feature

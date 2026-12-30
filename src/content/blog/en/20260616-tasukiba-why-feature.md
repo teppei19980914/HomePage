@@ -1,6 +1,6 @@
 ---
-title: 'Suggestions That Tell You "Why" — Tasukiba, the AI Operations Secretary'
-description: "A relevance score of 0.82 alone isn't enough. The \"Why?\" feature in Tasukiba, your AI operations secretary, adds a plain-language reason to every past record surfaced by semantic search — so your project management decisions get the context behind each suggestion."
+title: 'Suggestions That Explain ''Why'': Tasukiba''s New Feature'
+description: "A relevance score alone isn't enough. Tasukiba's 'Why?' feature adds a plain-language reason to every record it surfaces, for context behind each suggestion."
 date: 2026-06-16
 tags: ["tasukiba", "why-feature", "llm-re-ranking", "suggestion-engine", "pro-plan"]
 seriesCategory: "design"
@@ -160,4 +160,4 @@ That closes the technical bonus chapters. From here, I'll keep writing as things
 
 ## About Tasukiba
 
-The "Why?" feature is the core of Tasukiba Knowledge Relay's Pro plan, live as of release (2026-06-01). Each feature's experience is on the [product page](/HomePage/en/product/tasukiba/).
+The "Why?" feature is the core of Tasukiba Knowledge Relay's Pro plan, live as of release (2026-06-01). Each feature's experience is on the [product page](/HomePage/en/product/tasukiba/). This service was discontinued around August 2026 and is no longer available to try.

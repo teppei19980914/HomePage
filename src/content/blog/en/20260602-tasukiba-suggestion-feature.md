@@ -1,6 +1,6 @@
 ---
-title: 'Tasukiba, the AI Operations Secretary — Semantic Search Surfaces "The Past You Forgot"'
-description: "The core of AI operations secretary Tasukiba is its suggestion engine. Unlike ordinary project management tools where you search yourself, semantic search auto-surfaces your knowledge management history at three moments. Why push beats pull, the 3-axis score, and zero-cost-at-suggestion-time design."
+title: 'Tasukiba''s Semantic Search Surfaces ''The Past You Forgot'''
+description: "Tasukiba's core is its suggestion engine: semantic search auto-surfaces your project history at key moments. Why push beats pull, and the score behind it."
 date: 2026-06-02
 tags: ["tasukiba", "ai-operations-secretary", "semantic-search", "project-management", "knowledge-management"]
 seriesCategory: "design"
@@ -218,4 +218,4 @@ A. No special tagging is required. As long as you record projects, knowledge, an
 
 ## About Tasukiba
 
-The [product page](/HomePage/en/product/tasukiba/) walks through the suggestion feature. Chat semantic search and the "Why?" feature (both shipped, built on top of this engine) get their own dedicated deep-dives.
+The [product page](/HomePage/en/product/tasukiba/) walks through the suggestion feature. Chat semantic search and the "Why?" feature (both shipped, built on top of this engine) get their own dedicated deep-dives. This service was discontinued around August 2026 and is no longer available to try.

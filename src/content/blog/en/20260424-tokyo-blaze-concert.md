@@ -1,6 +1,6 @@
 ---
-title: "The Power of Small Contributions — Reflections from Tokyo Blaze Symphonic Band's 13th Concert"
-description: "Attending the Tokyo Blaze Symphonic Band's concert for the third consecutive year, I witnessed how individual efforts converge into a single piece of music — and what it taught me about team building and psychological safety."
+title: "The Power of Small Contributions: A Symphonic Band Concert"
+description: "At Tokyo Blaze Symphonic Band's concert for the third year running, I saw individual efforts converge into music — and what it taught me about team building."
 date: 2026-04-24
 tags: ["Team Building", "Psychological Safety", "Essay", "Music"]
 ---

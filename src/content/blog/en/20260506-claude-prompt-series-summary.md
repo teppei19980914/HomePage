@@ -1,6 +1,6 @@
 ---
 title: "Claude Prompt Mastery — complete guide index across 9 posts"
-description: "Wrapping up a nine-day series on Claude prompting. Built on the Anthropic official docs, the series covers three core principles, a workflow, and 42 ready-to-paste patterns. This index shows which post to read depending on what you're trying to accomplish."
+description: "Wrapping up a nine-day series on Claude prompting, built on Anthropic's official docs: three principles, a workflow, and 42 ready-to-paste patterns."
 date: 2026-05-06
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "summary", "learning"]
 ---

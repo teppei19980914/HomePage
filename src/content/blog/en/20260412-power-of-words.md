@@ -1,6 +1,6 @@
 ---
-title: '"Words Are Blades" — How a Single Phrase Can Stay with Someone Forever'
-description: "Inspired by a line from Detective Conan — 'Words are blades' — I reflect on the dual nature of language: the power to uplift and the power to wound. As an engineer, I practice 'maturing words before speaking.'"
+title: '"Words Are Blades": How One Phrase Can Stay With You'
+description: "A line from Detective Conan — 'words are blades' — on language's power to uplift or wound. As an engineer, I let words 'mature' before I speak them."
 date: 2026-04-12
 tags: ["Communication", "Team Building", "Essay", "Psychological Safety"]
 ---
@@ -76,6 +76,6 @@ If a single line ever stuck with you the way that one stuck with me, you might t
 
 ## Related Articles
 
-- [INTJ-AS (The Lone Grand Designer) — My Working Style Through Personality Assessment](/HomePage/en/blog/20260411-mbti-intj-working-style/) — Facing my own communication challenges
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — How the way we handle words underpins team safety
+- [INTJ-AS: My Working Style Through a Personality Test](/HomePage/en/blog/20260411-mbti-intj-working-style/) — Facing my own communication challenges
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — How the way we handle words underpins team safety
 - [From Funeral to Adventure: A Manager's Real Art of Asking](/HomePage/en/blog/20260509-art-of-asking-questions/) — Communication built on questions rather than answers

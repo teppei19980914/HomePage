@@ -1,6 +1,6 @@
 ---
-title: "Why Your Retrospectives (KPT) Don't Stick — Fixing \"Write It and Forget It\""
-description: "You run retrospectives (KPT) every time, yet they never seem to pay off next time. The reason is structural: you write them, then they get buried. Here are three reasons retrospectives go hollow — and how to make past lessons resurface right when you need them."
+title: "Why Your Retrospectives (KPT) Don't Stick: A Fix"
+description: "You run retrospectives every time, yet they never pay off next time — because you write them, then they get buried. Three reasons, and how to fix it."
 date: 2026-06-18
 tags: ["retrospective", "KPT", "knowledge management", "project management", "semantic search", "team building"]
 ---

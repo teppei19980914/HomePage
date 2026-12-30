@@ -1,6 +1,6 @@
 ---
-title: "From Plans That Never Survive Contact With Reality to an App You Just Follow — Why I Built Michinari"
-description: "After years of study plans, reading habits, and work logs falling apart, I built Michinari — an app where AI re-plans your schedule daily and reflects on your logs with you. This covers where the name comes from and the design idea behind letting a system carry the planning so you can focus on execution."
+title: "From Plans That Never Survive Reality to Michinari"
+description: "After years of study plans and work logs falling apart, I built Michinari — an app where AI re-plans your schedule daily and reflects on your logs with you."
 date: 2026-08-31
 tags: ["Side Project", "Michinari", "Study Management", "AI-Driven Development", "Essay"]
 ---
@@ -41,6 +41,6 @@ You can find the app itself at [Michinari](/HomePage/en/product/michinari/). The
 
 ## Related posts
 
-- [Everything Vanished Before I Hit "y" — Safety Design for a Self-Built AI Coding Tool](/HomePage/en/blog/20260829-vibe-coding-tool-safety-design/) — another product built on the same AI platform Michinari uses
+- [Everything Vanished Before I Hit 'y': Safety by Design](/HomePage/en/blog/20260829-vibe-coding-tool-safety-design/) — another product built on the same AI platform Michinari uses
 - [How I Went From "Build It, Never Use It" to Shipping Apps at Zero Operating Cost](/HomePage/en/blog/20260427-zero-cost-and-claude-code/) — the mindset behind continuing to build side projects
 - [The 1.01 Rule: What It Means to End Today at Your Best](/HomePage/en/blog/20260814-daily-one-percent-growth/) — accumulating progress through systems rather than willpower

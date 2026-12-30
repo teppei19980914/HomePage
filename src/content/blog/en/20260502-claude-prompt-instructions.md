@@ -1,6 +1,6 @@
 ---
-title: "Writing instructions Claude gets right on the first try — CLAUDE.md, motivation, XML, few-shot"
-description: "Are you repeating the same instructions to Claude every session? Anthropic's prompt engineering guide highlights five techniques that raise prompt quality across the board: CLAUDE.md, stating motivation, XML structuring, few-shot examples, and document ordering."
+title: "Writing Instructions Claude Gets Right the First Time"
+description: "Repeating the same instructions every session? Anthropic's guide has five fixes: CLAUDE.md, motivation, XML structure, few-shot examples, and ordering."
 date: 2026-05-02
 tags: ["Claude Code", "AI-driven development", "prompt engineering", "CLAUDE.md", "learning"]
 ---

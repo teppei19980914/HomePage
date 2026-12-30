@@ -1,6 +1,6 @@
 ---
-title: "Changing Sunday Night and Monday Morning — Tasukiba's Worldview as an AI Operations Secretary"
-description: "Sunday evening, you sigh about Monday's escalation. Tasukiba, an AI operations secretary, surfaces the project management context you need by semantic search before you go looking. Every product decision is judged by one question: does this brighten Monday morning? Here's the worldview, written with its emotional temperature intact."
+title: "Changing Sunday Night: Tasukiba's AI Secretary Worldview"
+description: "Tasukiba surfaces the project context you need before you go looking for it. Every decision is judged by one question: does this brighten Monday morning?"
 date: 2026-05-27
 tags: ["tasukiba", "indie-saas", "product-philosophy", "project-management", "essay"]
 seriesCategory: "origin"
@@ -150,4 +150,4 @@ A. The key is being able to reach the context your past self left behind — dec
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is a business SaaS that surfaces past project assets via semantic search. See the [product page](/HomePage/en/product/tasukiba/) for the worldview and screens.
+Tasukiba Knowledge Relay is a business SaaS that surfaces past project assets via semantic search. See the [product page](/HomePage/en/product/tasukiba/) for the worldview and screens. This service was discontinued around August 2026 and is no longer available to try.

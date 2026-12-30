@@ -1,6 +1,6 @@
 ---
-title: "Why I Drew the Tasuki Owl Three Times — General, Chat, and SNS"
-description: "The Tasuki Owl, face of Tasukiba my AI operations secretary, has three master images, not one. General (logo / favicon / OG), semantic-search chat, and SNS. Why I refused to make one image do everything, and how five derivatives cover each context."
+title: "Why I Drew the Tasuki Owl Three Times: Logo, Chat, SNS"
+description: "The Tasuki Owl has three master images, not one — general use, chat, and SNS — because one image can't cover every context."
 date: 2026-06-13
 tags: ["tasukiba", "mascot-ops", "brand-guidelines", "icon-design", "indie-saas"]
 seriesCategory: "brand"
@@ -218,4 +218,4 @@ Tomorrow closes the series's first half: **a six-month retrospective on launchin
 
 ## About Tasukiba
 
-The Tasuki Owl shows a different face on the [product page](/HomePage/en/product/tasukiba/) and in articles.
+The Tasuki Owl shows a different face on the [product page](/HomePage/en/product/tasukiba/) and in articles. This service was discontinued around August 2026 and is no longer available to try.

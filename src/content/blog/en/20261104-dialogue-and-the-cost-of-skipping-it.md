@@ -1,6 +1,6 @@
 ---
 title: "Dialogue Pools a Team's Wisdom — If the Foundation Holds"
-description: "The second half of our workshop's hands-on session: conversation versus dialogue, rephrasing 'why,' and a cautionary tale of what happens without that foundation."
+description: "The second half of our workshop's hands-on session: conversation vs dialogue, rephrasing 'why,' and what happens without that foundation."
 date: 2026-11-04
 tags: ["psychological safety", "dialogue", "one-on-ones", "team building", "management"]
 ---
@@ -55,6 +55,7 @@ A few small steps worth trying tomorrow: open replies with "thank you," lead cri
 
 ## Related Articles
 
+- [480 Hours, One Shutdown, and a Year of Leading Two Teams](/HomePage/en/blog/20261231-2026-year-in-review/) — this dialogue practice in the context of the whole 2026 retrospective
 - [Lead With Thanks, Then Feedback: Separating Gratitude From Critique](/HomePage/en/blog/20261031-gratitude-before-feedback/) — the foundation of "thank you" that makes this dialogue possible
 - [From Funeral to Adventure: A Manager's Real Art of Asking](/HomePage/en/blog/20260509-art-of-asking-questions/) — an earlier take on rephrasing "why"
 - [Acceptance Then, Contribution Now — Courage to Be Disliked](/HomePage/en/blog/20261006-courage-to-be-disliked-reread-10-years/) — accepting that you can't change another person's thinking

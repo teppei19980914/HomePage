@@ -38,7 +38,7 @@ Psychological safety isn't about being friendly; it's a team-wide shared belief 
 ## Related Articles
 
 - [Thank You First: Separating Gratitude From Critique](/HomePage/en/blog/20261031-gratitude-before-feedback/) — the follow-up, hands-on session to this seminar
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — the model that grounded this seminar
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — the model that grounded this seminar
 - [Why I Stopped Saying "Good Idea" — Words for a Flat Team](/HomePage/en/blog/20261012-replacing-good-with-wonderful/) — a closer look at everyday word choice in practice
 - [A Little Cheerfulness Alongside the Serious — Reading *Humor, Seriously*](/HomePage/en/blog/20260726-humor-is-the-secret-weapon/) — humor as an entry point to psychological safety
 - [What Matters Most for Engineers Comes Before Technical Skill: Integrity](/HomePage/en/blog/20260805-trust-before-technical-skill/) — on building a state where hard-to-say things can be shared

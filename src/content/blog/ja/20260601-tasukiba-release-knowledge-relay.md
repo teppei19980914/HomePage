@@ -147,4 +147,4 @@ seriesCategory: "milestone"
 
 ## たすきば について
 
-たすきば Knowledge Relay は、ナレッジを中核に据えた業務 SaaS です。月額 ¥0 から始められます。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からサービス概要・画面イメージ・プラン詳細をご確認いただけます。
+たすきば Knowledge Relay は、ナレッジを中核に据えた業務 SaaS です。月額 ¥0 から始められます。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からサービス概要・画面イメージ・プラン詳細をご確認いただけます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

@@ -168,4 +168,4 @@ seriesCategory: "design"
 
 ## たすきば について
 
-たすきば Knowledge Relay の UI は、 「ユーザに主導権を返す」 という信念で設計されています。 [プロダクトページ](/HomePage/ja/product/tasukiba/) で、実際の画面遷移とセルフサービス操作をご覧いただけます。
+たすきば Knowledge Relay の UI は、 「ユーザに主導権を返す」 という信念で設計されています。 [プロダクトページ](/HomePage/ja/product/tasukiba/) で、実際の画面遷移とセルフサービス操作をご覧いただけます。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。

@@ -1,6 +1,6 @@
 ---
-title: "The urge to decide fast is your strength's shadow — Need for Cognitive Closure and the 2-week rule"
-description: "People praised as fast decision-makers are often the most vulnerable to the Need for Cognitive Closure — the psychological pull to escape ambiguity by reaching for an answer too early. A look at Arie Kruglanski's concept, why structural thinkers are especially susceptible, and three small daily habits — the 3-column journal, the 2-week rule, and stopping at three Whys — that I'm using to retune my own judgment."
+title: "Deciding Fast Is Your Strength's Shadow: Cognitive Closure"
+description: "Fast decision-makers are often most vulnerable to the Need for Cognitive Closure — the urge to escape ambiguity too early — and three habits that retune it."
 date: 2026-05-20
 tags: ["metacognition", "cognitive-bias", "self-analysis", "habits", "essay"]
 ---
@@ -137,6 +137,6 @@ Tomorrow I'll write about what comes next when you've improved your own self-awa
 
 ## Related Articles
 
-- [When I realized my biggest gap wasn't technical — what an outside review showed me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) — The opening message from the gap analysis
-- [Thinking 101 — Fluency, Confirmation Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — Confirmation bias understood as a survival strategy
+- [The Biggest Gap Wasn't Technical: What a Review Showed Me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) — The opening message from the gap analysis
+- [Thinking 101: Fluency, Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — Confirmation bias understood as a survival strategy
 - [Self-Portrait by the Facts — Five Strengths, Five Weaknesses, and the Improvements I'm Working On](/HomePage/en/blog/20260510-objective-self-portrait/) — Turning your own weaknesses into a workable shape

@@ -14,7 +14,7 @@ Written as an equation, it looks like this:
 - Compounding at 1.01 daily: `1.01^365 ≈ 37.8`
 - Eroding at 0.99 daily: `0.99^365 ≈ 0.03`
 
-The daily difference is barely visible, but stretched across a year, the picture changes completely. Small daily effort compounds into a large long-term outcome. I touched on this idea before in ["Why Study for Certifications When AI Exists?" — Returning to Basics](/HomePage/en/blog/20260617-back-to-basics-study/), but it's worth digging into on its own.
+The daily difference is barely visible, but stretched across a year, the picture changes completely. Small daily effort compounds into a large long-term outcome. I touched on this idea before in [Why Study Certifications When AI Exists? Back to Basics](/HomePage/en/blog/20260617-back-to-basics-study/), but it's worth digging into on its own.
 
 ## What matters is the 0.01 gap, not a dramatic leap
 
@@ -34,9 +34,9 @@ Here's what makes the 1.01 rule both demanding and interesting: **the difference
 
 ## Consistency isn't a personality trait — it's a system
 
-I don't think people who keep growing are unusually willed or gritty. I think the ones who sustain it are the ones who are good at **building a system.** Study at the same time every day. Set a rule that the day is never a hard zero. Log what you learn. Publish it somewhere that holds you accountable. Systems like these make you less dependent on how you happen to feel that day. This is the same idea I explored in [Don't Bring Motivation to Work — Deliver Consistent Results Through Systems, Like Brushing Your Teeth](/HomePage/en/blog/20260423-motivation-is-not-needed/): results built on systems, not on willpower. The 1.01 rule isn't a pep talk — treat it as **a design principle for sustaining small effort**, and it becomes genuinely practical.
+I don't think people who keep growing are unusually willed or gritty. I think the ones who sustain it are the ones who are good at **building a system.** Study at the same time every day. Set a rule that the day is never a hard zero. Log what you learn. Publish it somewhere that holds you accountable. Systems like these make you less dependent on how you happen to feel that day. This is the same idea I explored in [Don't Bring Motivation to Work — Use Systems Instead](/HomePage/en/blog/20260423-motivation-is-not-needed/): results built on systems, not on willpower. The 1.01 rule isn't a pep talk — treat it as **a design principle for sustaining small effort**, and it becomes genuinely practical.
 
-This kind of 0.01 accumulation doesn't stay confined to your own growth, either. As I wrote in ["No Effort Goes Unrewarded" — How the Concept of Accumulating Luck Changed My Work](/HomePage/en/blog/20260414-effort-and-luck/), the same daily 1% effort that grows you also feeds what you contribute to the people around you.
+This kind of 0.01 accumulation doesn't stay confined to your own growth, either. As I wrote in [How "Accumulating Luck" Changed My Idea of Effort](/HomePage/en/blog/20260414-effort-and-luck/), the same daily 1% effort that grows you also feeds what you contribute to the people around you.
 
 ## Closing thoughts
 

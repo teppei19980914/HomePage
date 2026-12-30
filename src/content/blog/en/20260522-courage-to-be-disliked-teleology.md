@@ -1,6 +1,6 @@
 ---
-title: "'Only I protect me' — how The Courage to Be Disliked handed me back the steering wheel"
-description: "From caring deeply about how others saw me, to noticing 'how others evaluate me is their task' and starting to show up as myself. The Courage to Be Disliked's teleology rejects causal blame of the past and returns the steering wheel of life to your own hands. A reading note on the path through a job change and side-project that the book quietly backed me through."
+title: "'Only I Protect Me': The Courage to Be Disliked's Lesson"
+description: "From caring how others saw me, to realizing 'how others judge me is their task' — The Courage to Be Disliked handed me back my own steering wheel."
 date: 2026-05-22
 tags: ["reading", "Adler", "Courage to Be Disliked", "teleology", "essay"]
 featured: true
@@ -103,6 +103,6 @@ Tomorrow, I'll dig into the concept I only touched on today — **the separation
 
 ## Related Articles
 
-- [Thinking 101 — Fluency, Confirmation Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — The trap of collecting evidence only for the conclusion you've already reached
+- [Thinking 101: Fluency, Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — The trap of collecting evidence only for the conclusion you've already reached
 - [A manager's job is asking, not answering](/HomePage/en/blog/20260509-art-of-asking-questions/) — Turning "what are you choosing right now?" into a question
 - [Failure Science — life is too short to experience every failure firsthand](/HomePage/en/blog/20260419-failure-science/) — Treating past failure as material rather than as cause

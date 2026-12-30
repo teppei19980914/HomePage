@@ -1,6 +1,6 @@
 ---
-title: "When I realized my biggest gap wasn't technical — what an outside review showed me"
-description: "Approaching a career change at 27, I asked someone outside my circle to do a gap analysis on me. The most important line in the report wasn't about new skills or certifications. It was about turning the experience I already had into transferable knowledge, and seeing my own thinking habits more clearly. A reflection on the gap mid-career engineers most often miss."
+title: "The Biggest Gap Wasn't Technical: What a Review Showed Me"
+description: "Facing a career change at 27, an outside gap analysis taught me the key gap wasn't new skills — it was turning experience into transferable knowledge."
 date: 2026-05-19
 tags: ["self-analysis", "career", "metacognition", "tacit-knowledge", "essay"]
 ---
@@ -104,5 +104,5 @@ Tomorrow, I'll go deeper on the concept behind that "interpretation first" habit
 ## Related Articles
 
 - [Self-Portrait by the Facts — Five Strengths, Five Weaknesses, and the Improvements I'm Working On](/HomePage/en/blog/20260510-objective-self-portrait/) — What I got from letting an outside perspective organize me
-- [Thinking 101 — Fluency, Confirmation Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — A starting point for noticing your own thinking habits
+- [Thinking 101: Fluency, Bias, and the Opposite Question](/HomePage/en/blog/20260516-yale-thinking-holes/) — A starting point for noticing your own thinking habits
 - [A manager's job is asking, not answering](/HomePage/en/blog/20260509-art-of-asking-questions/) — Turning experience into questions, which is the first step toward formal knowledge

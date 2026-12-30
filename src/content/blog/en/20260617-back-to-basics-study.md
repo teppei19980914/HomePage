@@ -1,6 +1,6 @@
 ---
-title: "\"Why Study for Certifications When AI Exists?\" — Returning to Basics"
-description: "AI-driven development cuts learning costs to near zero and boosts productivity. The more I leaned on that convenience, the more I doubted whether studying still mattered. Here is why I returned to basics and chose to face the Information Processing Engineer Exam head-on."
+title: "Why Study Certifications When AI Exists? Back to Basics"
+description: "AI-driven development cuts learning costs near zero. The more I relied on it, the more I doubted studying — here's why I went back to the basics."
 date: 2026-06-17
 tags: ["AI-driven development", "certification", "continuous learning", "career", "essay", "self-growth"]
 ---

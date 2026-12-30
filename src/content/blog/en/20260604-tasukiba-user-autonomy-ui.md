@@ -1,6 +1,6 @@
 ---
-title: "Return the Controls — AI Operations Secretary Tasukiba's UI Without a Gatekeeper"
-description: "Plan changes, cancellations, downgrades — all done with zero vendor round-trips in AI operations secretary Tasukiba. 'Your data is yours' export, the one self-role-change exception, and matching what the screen offers to what you're authorized to do. Project management put back in your own hands."
+title: "Tasukiba's UI Has No Gatekeeper: Controls Back to You"
+description: "Plan changes, cancellations, downgrades — all with zero vendor round-trips in Tasukiba, plus 'your data is yours' export and self-service screens."
 date: 2026-06-04
 tags: ["tasukiba", "ai-operations-secretary", "project-management", "ui-design", "user-autonomy"]
 seriesCategory: "design"
@@ -166,4 +166,4 @@ Chapter K next — **community, hiring, culture**. Tomorrow: **"empathy as the h
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay's UI is built on the conviction that autonomy belongs with the user. See the [product page](/HomePage/en/product/tasukiba/) for actual screens and self-service flows.
+Tasukiba Knowledge Relay's UI is built on the conviction that autonomy belongs with the user. See the [product page](/HomePage/en/product/tasukiba/) for actual screens and self-service flows. This service was discontinued around August 2026 and is no longer available to try.

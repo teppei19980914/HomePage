@@ -1,6 +1,6 @@
 ---
-title: "The day I stopped trying to move other people — Adler's separation of tasks, finally landing"
-description: "From the days when I was wearing myself out trying to make other people move, to the moment 'how others evaluate me is their task' actually hit me at work. A reading note on how The Courage to Be Disliked's separation of tasks finally landed, at home and at the office — and the 1-on-1 phrase I use to keep the principle alive in daily conversation."
+title: "The Day I Stopped Trying to Move Other People: Adler"
+description: "From wearing myself out trying to change people, to the moment 'how others judge me is their task' finally landed — Adler's separation of tasks at work."
 date: 2026-05-23
 tags: ["reading", "Adler", "Courage to Be Disliked", "separation of tasks", "management"]
 ---

@@ -48,6 +48,6 @@ Next time, I'll cover the other half of the book: the leader's toolkit, and the 
 ## Related Articles
 
 - [Psychological Safety Isn't a Friendly Team: Seminar Notes](/HomePage/en/blog/20261015-psychological-safety-internal-seminar-recap/) — the seminar built on this book, among other sources
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — the first post to cover the mistake-reporting paradox
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — the first post to cover the mistake-reporting paradox
 - ["Trust Comes Before Technical Skill for Engineers"](/HomePage/en/blog/20260805-trust-before-technical-skill/) — on sharing mistakes honestly instead of hiding them
-- ["Black Box Thinking" — Life Is Too Short to Experience Every Failure Yourself](/HomePage/en/blog/20260419-failure-science/) — on building a culture where failure can be reported
+- ["Black Box Thinking": Life's Too Short to Fail at Everything](/HomePage/en/blog/20260419-failure-science/) — on building a culture where failure can be reported

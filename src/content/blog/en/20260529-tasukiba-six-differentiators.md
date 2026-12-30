@@ -1,6 +1,6 @@
 ---
-title: "How Is Tasukiba Different From an Ordinary Project Management Tool? Six Axes"
-description: "Where an ordinary project management tool makes you full-text search and hunt yourself, Tasukiba — an AI operations secretary — surfaces related assets by semantic search. The six differentiation axes came from stubborn preference, not market research: semantic suggestions, pricing that keeps you going, retrieval of past assets, cross-tenant community, user autonomy, and a place for knowledge management."
+title: "How Tasukiba Differs From Ordinary Project Tools: 6 Axes"
+description: "Ordinary project tools make you search yourself; Tasukiba surfaces related assets by semantic search — six axes chosen by preference, not research."
 date: 2026-05-29
 tags: ["tasukiba", "business-saas", "differentiation", "product-strategy", "indie-saas"]
 seriesCategory: "design"
@@ -119,4 +119,4 @@ Next time: the face of the service — **the birth of the official mascot, the T
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay tries to be a business SaaS and a place to settle, both. See the [product page](/HomePage/en/product/tasukiba/) for how the six axes show up in the actual screens.
+Tasukiba Knowledge Relay tries to be a business SaaS and a place to settle, both. See the [product page](/HomePage/en/product/tasukiba/) for how the six axes show up in the actual screens. This service was discontinued around August 2026 and is no longer available to try.

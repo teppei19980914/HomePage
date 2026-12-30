@@ -1,6 +1,6 @@
 ---
-title: "Five hours that felt like two — Adler's 'now, here' as I actually felt it"
-description: "A night studying for an InfoSec certification when five hours felt like two: body exhausted, time forgotten. That, I realized, is what 'live now, here' actually feels like. The closing post of the three-part Adler series, woven with my habit of overthinking my career and the moment a teammate said 'thank you' for an AI rollout."
+title: "Five Hours That Felt Like Two: Adler's 'Now, Here'"
+description: "A night of studying when five hours felt like two taught me what Adler's 'live now, here' feels like — closing a three-part series on his ideas."
 date: 2026-05-24
 tags: ["reading", "Adler", "Courage to Be Disliked", "contribution", "essay"]
 ---
@@ -64,8 +64,8 @@ Looking back at what I wrote over April and May, what I was actually circling �
 
 | Axis | What to check | Companion article |
 | --- | --- | --- |
-| **1. Inner cognition** | Catching your own judgment habits as structure | [The urge to decide fast is your strength's shadow — Need for Cognitive Closure and the 2-week rule](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) |
-| **2. Outer evaluation** | Borrowing other people's eyes to see your own blind spots | [When I realized my biggest gap wasn't technical — what an outside review showed me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) |
+| **1. Inner cognition** | Catching your own judgment habits as structure | [Deciding Fast Is Your Strength's Shadow: Cognitive Closure](/HomePage/en/blog/20260520-cognitive-closure-and-2-week-rule/) |
+| **2. Outer evaluation** | Borrowing other people's eyes to see your own blind spots | [The Biggest Gap Wasn't Technical: What a Review Showed Me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) |
 | **3. Team reproducibility** | Writing down how I run a team, so I can reproduce it elsewhere | [Knowing psychological safety isn't enough — the four stages](/HomePage/en/blog/20260521-designing-psychological-safety/) |
 
 Every three years, run **all three axes in one pass.**
@@ -139,5 +139,5 @@ One last sentence for myself, before closing:
 ## Related Articles
 
 - ["Only I protect me" — how The Courage to Be Disliked handed me back the steering wheel](/HomePage/en/blog/20260522-courage-to-be-disliked-teleology/) — Part 1: teleology and resolve
-- [The day I stopped trying to move other people — Adler's separation of tasks, finally landing](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — Part 2: separation of tasks, at home and at work
-- [When I realized my biggest gap wasn't technical — what an outside review showed me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) — Stacking points where you can, "now, here"
+- [The Day I Stopped Trying to Move Other People: Adler](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — Part 2: separation of tasks, at home and at work
+- [The Biggest Gap Wasn't Technical: What a Review Showed Me](/HomePage/en/blog/20260519-real-gap-isnt-technical/) — Stacking points where you can, "now, here"

@@ -1,6 +1,6 @@
 ---
-title: "Two-Year Monetization Check — But the AI Operations Secretary Tasukiba Doesn't Stop"
-description: "If AI operations secretary Tasukiba monetizes within two years, it takes the growth path. If not, sales stops — but the service doesn't, because I keep using it as my own project management tool. Separating business judgment from tool continuation, explained honestly."
+title: "Two-Year Monetization Check: Tasukiba Keeps Running"
+description: "If Tasukiba monetizes within two years, it grows; if not, sales stops, but the tool doesn't — I keep using it myself. Business judgment, explained honestly."
 date: 2026-06-08
 tags: ["tasukiba", "ai-operations-secretary", "project-management", "business-strategy", "indie-saas"]
 seriesCategory: "business"
@@ -147,4 +147,4 @@ Tomorrow: **the v1 post-release roadmap — Phase 2 and Phase 3**.
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay comes with a guarantee that the service survives even the monetization-doesn't-happen scenario. See the [product page](/HomePage/en/product/tasukiba/) for current state and long-term vision.
+Tasukiba Knowledge Relay comes with a guarantee that the service survives even the monetization-doesn't-happen scenario. See the [product page](/HomePage/en/product/tasukiba/) for current state and long-term vision. This service was discontinued around August 2026 and is no longer available to try.

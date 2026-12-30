@@ -1,6 +1,6 @@
 ---
-title: "Falling Behind Doesn't Break the Plan — Why Michinari's Exam Schedule Never Piles Up"
-description: "A certification exam study plan usually breaks the moment you fall behind, because the missed workload piles onto tomorrow. Michinari, a side-project app, instead rebalances daily quotas across the remaining time, tracks rest days, logs progress separately from understanding, and has AI analyze the outcome afterward."
+title: "Falling Behind Doesn't Break the Plan: Michinari's Fix"
+description: "A study plan usually breaks once you fall behind, since missed work piles onto tomorrow. Michinari instead rebalances daily quotas across the days left."
 date: 2026-09-03
 tags: ["Certification Exams", "Study Management", "Michinari", "Side Project", "AI-Driven Development"]
 ---
@@ -33,10 +33,10 @@ After you register a pass/fail result and score, AI traces back through your dai
 
 ## Closing
 
-As long as a person has to keep rebuilding the plan themselves, falling behind easily becomes the moment a plan collapses. Michinari's exam feature pushes that work onto the system so a person only has to focus on "just do today's amount." As I wrote in ["Why Study for Certifications When AI Exists?" — Returning to Basics](/HomePage/en/blog/20260617-back-to-basics-study/), how I approach studying itself hasn't changed — this is a tool built to reduce the burden around it.
+As long as a person has to keep rebuilding the plan themselves, falling behind easily becomes the moment a plan collapses. Michinari's exam feature pushes that work onto the system so a person only has to focus on "just do today's amount." As I wrote in [Why Study Certifications When AI Exists? Back to Basics](/HomePage/en/blog/20260617-back-to-basics-study/), how I approach studying itself hasn't changed — this is a tool built to reduce the burden around it.
 
 ## Related posts
 
-- [From Plans That Never Survive Contact With Reality to an App You Just Follow — Why I Built Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy and where its name comes from
-- ["Why Study for Certifications When AI Exists?" — Returning to Basics](/HomePage/en/blog/20260617-back-to-basics-study/) — why I still study for certifications
+- [From Plans That Never Survive Reality to Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy and where its name comes from
+- [Why Study Certifications When AI Exists? Back to Basics](/HomePage/en/blog/20260617-back-to-basics-study/) — why I still study for certifications
 - [The 1.01 Rule: What It Means to End Today at Your Best](/HomePage/en/blog/20260814-daily-one-percent-growth/) — accumulating progress without chasing perfection

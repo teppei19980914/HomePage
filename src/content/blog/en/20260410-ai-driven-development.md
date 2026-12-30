@@ -1,6 +1,6 @@
 ---
-title: '"The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared'
-description: "A developer with zero Flutter experience used Claude Code to ship a production app in 3 weeks. This article compares every phase — from planning to testing — with real data showing 6-9x faster delivery and 6x higher test density."
+title: 'AI-Driven vs Traditional Development: Testing Disappeared'
+description: "With zero Flutter experience, I used Claude Code to ship a production app in 3 weeks, comparing every phase to traditional dev: 6-9x faster, 6x more tests."
 date: 2026-04-10
 tags: ["AI-Driven Development", "Claude Code", "Flutter", "Side Project", "Productivity", "New Programmers"]
 featured: true

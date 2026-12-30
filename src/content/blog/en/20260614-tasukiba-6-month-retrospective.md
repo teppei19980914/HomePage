@@ -1,6 +1,6 @@
 ---
-title: "Six Months to Ship an AI Operations Secretary — A Solo-Dev Recap"
-description: "From 2025-12 kickoff to 2026-06-01 release, a month-by-month retrospective of building Tasukiba, my AI operations secretary for project management and semantic search. 450+ improvements, shipped solo in 480 hours alongside a day job. The honest timeline."
+title: "Six Months to Ship an AI Secretary: A Solo-Dev Recap"
+description: "From December kickoff to June release, a month-by-month retrospective of building Tasukiba solo: 450+ improvements in 480 hours alongside a day job."
 date: 2026-06-14
 tags: ["tasukiba", "indie-saas", "ai-assisted-dev", "claude-code", "retrospective"]
 seriesCategory: "milestone"
@@ -285,10 +285,11 @@ Tasukiba Knowledge Relay is always at the [product page](/HomePage/en/product/ta
 
 ## Related posts
 
+- [480 Hours, One Shutdown, and a Year of Leading Two Teams](/HomePage/en/blog/20261231-2026-year-in-review/) — what happened about two months after launch, when I shut it down
 - [Three master images for the mascot](/HomePage/en/blog/20260613-tasukiba-three-master-images/) — series part 19, mascot ops
 - [An hour a day was evaporating — why I built Tasukiba](/HomePage/en/blog/20260526-tasukiba-why-i-made-it/) — series part 1, the starting point of this six-month journey
 - [A "cash cow in ten years" — what I want Tasukiba to do in my life](/HomePage/en/blog/20260611-tasukiba-ten-year-vision/) — where this six-month MVP is headed
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is a business SaaS shipped on 2026-06-01 after six months of solo development. See the [product page](/HomePage/en/product/tasukiba/) and give it a try.
+Tasukiba Knowledge Relay is a business SaaS shipped on 2026-06-01 after six months of solo development. It was shut down about two months after launch, so it's no longer available to try. The source is up on the [product page](/HomePage/en/product/tasukiba/) as a portfolio piece.

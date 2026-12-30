@@ -1,6 +1,6 @@
 ---
-title: "I Launched My Homepage — Consolidating Scattered Information into One Place"
-description: "I built a personal homepage with Astro v6, GitHub Pages, and AI-driven development. Here's why I consolidated my career, skills, products, and blog into a single site, and what I hope to achieve."
+title: "I Launched My Personal Homepage With Astro and AI"
+description: "I built a personal homepage with Astro v6, GitHub Pages, and AI-driven development, bringing my career, products, and blog into one site."
 date: 2026-04-06
 tags: ["Portfolio", "Introduction", "Astro", "Side Project", "AI-Driven Development"]
 ---
@@ -74,8 +74,8 @@ As an engineer, I built this site with a bit of technical intent:
 
 ## Related Articles
 
-- ["The Testing Phase Disappeared" — AI-Driven vs Traditional Development Compared](/HomePage/en/blog/20260410-ai-driven-development/) — Real numbers from building an app in 3 weeks with AI
-- [From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The philosophy behind my side project
+- [AI-Driven vs Traditional Development: Testing Disappeared](/HomePage/en/blog/20260410-ai-driven-development/) — Real numbers from building an app in 3 weeks with AI
+- [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The philosophy behind my side project
 - [YumeHashi's Tech Stack and 5 Implementation Challenges](/HomePage/en/blog/20260407-yumehashi-tech-stack/) — Flutter Web / Drift / Riverpod design decisions
 
 ## In Closing

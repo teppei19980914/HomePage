@@ -1,6 +1,6 @@
 ---
-title: "Let AI Draft the Monthly Report, Keep the Final Call for Yourself — Why Michinari Never Auto-Submits"
-description: "Facing a monthly report or biannual review, you can't recall what you actually did this period. Michinari, my side-project app, generates monthly and biannual report drafts from your daily work logs, but never trusts its own self-assessment blindly and always leaves submission to you by hand."
+title: "Let AI Draft Reports, Keep the Final Call: Michinari"
+description: "Facing a monthly report, you can't recall what you did. Michinari drafts summaries from your daily logs but always leaves the final submission to you."
 date: 2026-09-09
 tags: ["Productivity", "Michinari", "Side Project", "AI-Driven Development", "Study Management"]
 ---
@@ -33,6 +33,6 @@ The work of writing a report or review sheet doesn't disappear. But once AI take
 
 ## Related posts
 
-- [From Plans That Never Survive Contact With Reality to an App You Just Follow — Why I Built Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy
-- [Everything Vanished Before I Hit "y" — Safety Design for a Self-Built AI Coding Tool](/HomePage/en/blog/20260829-vibe-coding-tool-safety-design/) — the same principle of drawing a line between AI's job and human confirmation
+- [From Plans That Never Survive Reality to Michinari](/HomePage/en/blog/20260831-michinari-story/) — the app's overall design philosophy
+- [Everything Vanished Before I Hit 'y': Safety by Design](/HomePage/en/blog/20260829-vibe-coding-tool-safety-design/) — the same principle of drawing a line between AI's job and human confirmation
 - [Trust Comes Before Technical Skill for Engineers](/HomePage/en/blog/20260805-trust-before-technical-skill/) — why sharing honestly without hiding anything is the foundation of trust

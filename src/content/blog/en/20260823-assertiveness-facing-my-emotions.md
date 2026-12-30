@@ -17,13 +17,13 @@ I think I've spent a lot of moments prioritizing stability in the room, pushing 
 
 One idea from the book that stayed with me was about how to face criticism. There's a distance possible between **accepting** criticism and **receiving** it.
 
-I used to take any critique from someone else and swallow it whole, as if it were a verdict on my entire worth. But holding that distance — receiving it rather than accepting it outright — turns criticism into something you can pick up and look at, rather than something that defines the whole of you. That distance feels close to the sense I described in [The day I stopped trying to move other people — Adler's separation of tasks, finally landing](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/): how someone else evaluates you is their task, not yours.
+I used to take any critique from someone else and swallow it whole, as if it were a verdict on my entire worth. But holding that distance — receiving it rather than accepting it outright — turns criticism into something you can pick up and look at, rather than something that defines the whole of you. That distance feels close to the sense I described in [The Day I Stopped Trying to Move Other People: Adler](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/): how someone else evaluates you is their task, not yours.
 
 ## Before you speak, give your own feelings words
 
 The other idea that stuck with me is that **before you communicate something, you need to give your own feelings words.** If you start speaking before you've put what you're actually feeling into language, in your own head, that feeling tends to leak out sideways through tone or behavior instead. So pausing before you speak, and turning your own feeling into your own words first, turned out to be a necessary step I'd been skipping.
 
-That connects to the habit I described in ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/): letting words rest before you send them out. That post was about words aimed at someone else. What I noticed this time is that a step comes before that one — **words aimed at yourself, first.**
+That connects to the habit I described in ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/): letting words rest before you send them out. That post was about words aimed at someone else. What I noticed this time is that a step comes before that one — **words aimed at yourself, first.**
 
 ## Each person lives their own reality
 
@@ -47,6 +47,6 @@ It was framed as a book about communication. But it feels closer to a question a
 
 ## Related Articles
 
-- [The day I stopped trying to move other people — Adler's separation of tasks, finally landing](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — separating someone else's evaluation of you from your own task
-- ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/) — letting words rest before you speak them
+- [The Day I Stopped Trying to Move Other People: Adler](/HomePage/en/blog/20260523-courage-to-be-disliked-separation-of-tasks/) — separating someone else's evaluation of you from your own task
+- ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/) — letting words rest before you speak them
 - [Trust Comes Before Technical Skill for Engineers](/HomePage/en/blog/20260805-trust-before-technical-skill/) — sharing openly instead of hiding what you feel

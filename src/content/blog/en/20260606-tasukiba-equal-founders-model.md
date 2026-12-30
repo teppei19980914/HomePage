@@ -1,6 +1,6 @@
 ---
-title: "Equal-Founders Model — Why the AI Operations Secretary Tasukiba Refuses Top-Down"
-description: "Final decisions on AI operations secretary Tasukiba rest with me, but the team runs as an 'equal-founders model,' not top-down. When opinions split, a three-layer discussion (team → outside → team) decides. It's designed to prove out a high-psychological-safety org that can sustain a project management service for the long run."
+title: "Equal-Founders Model: Why Tasukiba Refuses Top-Down"
+description: "Final calls on Tasukiba rest with me, but the team runs as an 'equal-founders model' — when opinions split, a three-layer discussion decides."
 date: 2026-06-06
 tags: ["tasukiba", "ai-operations-secretary", "team-operations", "decision-making", "psychological-safety"]
 seriesCategory: "team"
@@ -166,4 +166,4 @@ Tomorrow: failure-time team culture — **One For All, and "thank you for report
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay runs service-building and organizational-culture experiments side by side. See the [product page](/HomePage/en/product/tasukiba/) and join the Discord if any of this resonates.
+Tasukiba Knowledge Relay runs service-building and organizational-culture experiments side by side. See the [product page](/HomePage/en/product/tasukiba/) and join the Discord if any of this resonates. This service was discontinued around August 2026 and is no longer available to try.

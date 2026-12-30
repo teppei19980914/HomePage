@@ -1,6 +1,6 @@
 ---
-title: "The Art of Spending Money — Invisible Value and the Real Wealth Called Independence"
-description: "Reading notes on The Art of Spending Money. The book frames the real value of money as the gap between what you have and what you want, and argues that invisible value — not visible status — is what generates happiness and independence. I tie its core ideas to my own habit of paying with gratitude toward the people behind a product or service."
+title: "The Art of Spending Money: Invisible Value, Real Wealth"
+description: "Reading notes on The Art of Spending Money: real value is the gap between what you have and want, and invisible value, not status, brings independence."
 date: 2026-05-17
 tags: ["reading", "money", "happiness", "independence", "values"]
 ---
@@ -79,5 +79,5 @@ Money advice ends up, in the end, being **the work of editing your own values**.
 
 ## Related Articles
 
-- [Reading Notes on Reinventing Organizations — Why Pyramids Fail and How to Build a Self-Driven Team](/HomePage/en/blog/20260518-teal-organization/) — "Independence" seen from an organizational angle
+- [Reinventing Organizations: Why Pyramids Fail, Teal Works](/HomePage/en/blog/20260518-teal-organization/) — "Independence" seen from an organizational angle
 - [Anything But Absolute Yes Is a No — Essentialism in Practice](/HomePage/en/blog/20260508-essentialism-saying-no/) — Deciding what to spend money and time on

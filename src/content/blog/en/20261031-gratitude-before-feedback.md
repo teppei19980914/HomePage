@@ -65,4 +65,4 @@ My best guess at why: saying "thank you" signals "this person won't shoot down w
 - [Psychological Safety Isn't a Friendly Team: Seminar Notes](/HomePage/en/blog/20261015-psychological-safety-internal-seminar-recap/) — the first session this follow-up builds on
 - [Being Right Doesn't Move People: Functional Contextualism](/HomePage/en/blog/20261028-psychologically-flexible-leadership/) — the antecedent-behavior-consequence model behind this
 - [Why I Stopped Saying 'Good Idea' — Words for a Flat Team](/HomePage/en/blog/20261012-replacing-good-with-wonderful/) — a deeper look at everyday word choice
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — the concrete steps behind the "implementation" phase
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — the concrete steps behind the "implementation" phase

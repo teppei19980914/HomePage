@@ -108,4 +108,4 @@ If this homepage becomes a doorway to knowing me, and a small spark for you to b
 
 - [About Me in 5 Minutes — How to Walk Through This Site](/HomePage/en/blog/20260417-about-me-guide/) — How to navigate this site to grasp me fastest
 - [From "Built and Never Used" to "Apps Live at Zero Cost"](/HomePage/en/blog/20260427-zero-cost-and-claude-code/) — The technical choices behind the zero-cost operation
-- [From "YumeLog" to "YumeHashi" — Building a Bridge Between Dreams and Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The ideological backdrop behind "leaving"
+- [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/) — The ideological backdrop behind "leaving"

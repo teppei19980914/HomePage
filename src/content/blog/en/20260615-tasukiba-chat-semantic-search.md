@@ -1,6 +1,6 @@
 ---
-title: "Just Talk to Tasukiba — Semantic Search Chat in Your AI Operations Secretary"
-description: "\"Wasn't there a retrospective about resource shortage last month?\" Just ask, and Tasukiba, your AI operations secretary, returns past knowledge management records by semantic search. How it beats a normal project management tool where you hunt records yourself."
+title: "Just Talk to Tasukiba: Semantic Search Chat Explained"
+description: "\"Wasn't there a retrospective about this last month?\" Just ask — Tasukiba returns past records by semantic search, beating tools where you hunt yourself."
 date: 2026-06-15
 tags: ["tasukiba", "chat-semantic-search", "semantic-search", "voyage-ai", "pgvector"]
 seriesCategory: "design"
@@ -141,4 +141,4 @@ Tomorrow's post: the third unique feature, **the "Why?" feature** — also shipp
 
 ## About Tasukiba
 
-Chat semantic search shipped at release (2026-06-01). Each feature's experience is on the [product page](/HomePage/en/product/tasukiba/).
+Chat semantic search shipped at release (2026-06-01). Each feature's experience is on the [product page](/HomePage/en/product/tasukiba/). This service was discontinued around August 2026 and is no longer available to try.

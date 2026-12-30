@@ -29,7 +29,7 @@ The opposite state — a clear sense of what to do now, a clear reason for resti
 
 If you want to treat time as something worth protecting, **putting it into words** helps. What am I doing today? What am I deliberately not doing today? Which single hour today matters most? Writing even that much down changes how time looks to you.
 
-Time is abstract, and abstract things slip past unmanaged unless you pay deliberate attention. So write it down — turn it into something visible. That's almost the inverse of the "write it and forget it" pattern I described in [Why Your Retrospectives (KPT) Don't Stick — Fixing "Write It and Forget It"](/HomePage/en/blog/20260618-retrospective-not-wasted/): logging how you actually spend your days, consistently, leaves you something concrete to look back on when you ask "what did I even do this year?" Things that stay vague in your head gain an outline the moment you put them into writing. That's true of technical learning, and it turns out to be just as true of time itself.
+Time is abstract, and abstract things slip past unmanaged unless you pay deliberate attention. So write it down — turn it into something visible. That's almost the inverse of the "write it and forget it" pattern I described in [Why Your Retrospectives (KPT) Don't Stick: A Fix](/HomePage/en/blog/20260618-retrospective-not-wasted/): logging how you actually spend your days, consistently, leaves you something concrete to look back on when you ask "what did I even do this year?" Things that stay vague in your head gain an outline the moment you put them into writing. That's true of technical learning, and it turns out to be just as true of time itself.
 
 ## Closing thoughts
 

@@ -1,6 +1,6 @@
 ---
-title: 'A "Cash Cow in Ten Years" — What My AI Operations Secretary Will Do for Me'
-description: "What I want for Tasukiba, my AI operations secretary, in ten years isn't a hyper-growth IPO — it's a slowly rooted tree. A semantic-search tool for project management and knowledge management that grows on word of mouth, with profits fueling the next challenge."
+title: 'A ''Cash Cow in Ten Years'': What Tasukiba Will Do for Me'
+description: "What I want for Tasukiba in ten years isn't a hyper-growth IPO, it's a slowly rooted tree growing on word of mouth, profits fueling the next challenge."
 date: 2026-06-11
 tags: ["tasukiba", "long-term-vision", "indie-saas", "founding", "psychological-safety"]
 seriesCategory: "origin"
@@ -136,4 +136,4 @@ The series moves into bonus chapters (Chapter M) next. Coming up: **how the Tasu
 
 ## About Tasukiba
 
-Tasukiba Knowledge Relay is a business SaaS trying to put down roots on a ten-year horizon. See the [product page](/HomePage/en/product/tasukiba/) and feel free to say hi on Discord.
+Tasukiba Knowledge Relay is a business SaaS trying to put down roots on a ten-year horizon. See the [product page](/HomePage/en/product/tasukiba/) and feel free to say hi on Discord. This service was discontinued around August 2026 and is no longer available to try.

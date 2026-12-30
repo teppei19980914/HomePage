@@ -1,6 +1,6 @@
 ---
-title: '"Black Box Thinking" — Life Is Too Short to Experience Every Failure Yourself'
-description: "Reading 'Black Box Thinking' revealed how ego blocks learning from failure. I explore the mechanisms of self-esteem-driven denial and how engineers can build systems to detect, report, and leverage failure."
+title: '"Black Box Thinking": Life''s Too Short to Fail at Everything'
+description: "Reading 'Black Box Thinking' showed how ego blocks learning from failure, and how engineers can build systems to detect, report, and learn from it."
 date: 2026-04-19
 tags: ["Reading", "Self-Growth", "Team Building", "Psychological Safety", "Essay"]
 ---
@@ -90,6 +90,6 @@ Life is too short to experience every failure firsthand. That's exactly why we h
 
 ## Related Articles
 
-- [What Reading Gave Me Wasn't Knowledge — It Was the Habit of Thinking from Multiple Angles](/HomePage/en/blog/20260415-reading-and-perspective/) — Multi-perspective thinking from reading
-- ["Words Are Blades" — How a Single Phrase Can Stay with Someone Forever](/HomePage/en/blog/20260412-power-of-words/) — Psychological safety and communication
+- [What Reading Gave Me Wasn't Knowledge, But a Habit](/HomePage/en/blog/20260415-reading-and-perspective/) — Multi-perspective thinking from reading
+- ["Words Are Blades": How One Phrase Can Stay With You](/HomePage/en/blog/20260412-power-of-words/) — Psychological safety and communication
 - [A little levity inside seriousness: reading Humor, Seriously](/HomePage/en/blog/20260726-humor-is-the-secret-weapon/) — How owning your own mistakes connects to humor and safety

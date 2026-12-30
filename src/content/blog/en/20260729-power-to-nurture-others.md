@@ -1,6 +1,6 @@
 ---
-title: "Autonomy support runs both ways: reading Why We Do What We Do"
-description: "Reading Deci and Flaste's Why We Do What We Do reframed motivation for me: we're shaped by society, but we also shape it — even in a controlling environment, how we treat others can nurture their autonomy and sense of competence."
+title: "Autonomy Support Runs Both Ways: A Reading Reflection"
+description: "Reading Deci and Flaste's Why We Do What We Do reframed motivation for me: we're shaped by society, but how we treat others can nurture their autonomy too."
 date: 2026-07-29
 tags: ["reading-notes", "intrinsic-motivation", "autonomy-support", "competence", "management"]
 ---
@@ -45,4 +45,4 @@ Finding what I want to do matters. But I want to spend just as much care thinkin
 
 - [Don't bring motivation to work — deliver consistent results through systems, like brushing your teeth](/HomePage/en/blog/20260423-motivation-is-not-needed/) — supporting motivation through systems rather than willpower
 - [A manager's job is asking, not answering](/HomePage/en/blog/20260509-art-of-asking-questions/) — treating the other person as an active agent through the questions you ask
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — designing a space that supports autonomy
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — designing a space that supports autonomy

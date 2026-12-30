@@ -43,6 +43,6 @@ I still want to take sincerity seriously at work. But sincerity shouldn't have t
 
 ## Related Articles
 
-- [Knowing psychological safety isn't enough — the four stages: understand, design, implement, reproduce](/HomePage/en/blog/20260521-designing-psychological-safety/) — the foundation that lets humor actually work
+- [Psychological Safety: Understand, Design, Reproduce It](/HomePage/en/blog/20260521-designing-psychological-safety/) — the foundation that lets humor actually work
 - [Failure Science — life is too short to experience every failure firsthand](/HomePage/en/blog/20260419-failure-science/) — on building a culture that owns its mistakes
 - [A manager's job is asking, not answering](/HomePage/en/blog/20260509-art-of-asking-questions/) — how a leader shapes the room

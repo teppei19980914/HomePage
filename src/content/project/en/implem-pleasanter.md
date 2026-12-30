@@ -27,6 +27,6 @@ Project to replace a major manufacturer's traditionally manual-heavy management 
 
 | Achievement | Detail |
 |---|---|
-| Project scale ×4 | Expanded the engagement from ¥1.5M / 1 person-month to ¥1.5M / approx. 4 person-months |
+| Project scale ×4 | Expanded the engagement from roughly 1 person-month to about 4 person-months of billed scope |
 | Earned trust | Built consensus and trust with stakeholders, leading to ongoing customer confidence |
 | Fast incident resolution | Identified a PostgreSQL SEQUENCE primary-key uniqueness violation through self-acquired knowledge and resolved it quickly |

@@ -1,6 +1,6 @@
 ---
-title: "Reading Notes on Reinventing Organizations — Why Pyramids Fail and How to Build a Self-Driven Team"
-description: "A reading note on the illustrated introduction to Reinventing Organizations (Teal). Tracing organizational evolution from Red to Teal, this article unpacks why pyramid structures break at scale, what genuine delegation looks like, and how a rookie team lead can stop accidentally killing intrinsic motivation."
+title: "Reinventing Organizations: Why Pyramids Fail, Teal Works"
+description: "A reading note on Reinventing Organizations: why pyramids break at scale, what real delegation looks like, and how a rookie lead avoids killing motivation."
 date: 2026-05-18
 tags: ["reading", "organization", "management", "psychological-safety", "delegation"]
 ---

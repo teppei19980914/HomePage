@@ -136,4 +136,4 @@ Claude Code のリソースを、たすきばに継続投下し続けるので�
 
 ## たすきば について
 
-たすきば Knowledge Relay は、10 年スパンで根を張ろうとしている業務 SaaS です。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からサービス概要をご確認のうえ、Discord でも気軽に話しかけてください。
+たすきば Knowledge Relay は、10 年スパンで根を張ろうとしている業務 SaaS です。 [プロダクトページ](/HomePage/ja/product/tasukiba/) からサービス概要をご確認のうえ、Discord でも気軽に話しかけてください。 本サービスは2026年8月頃に運用を終了しており、現在は体験できません。
