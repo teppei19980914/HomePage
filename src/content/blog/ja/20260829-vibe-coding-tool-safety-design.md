@@ -42,6 +42,7 @@ AIとの対話とローカルのソースコードを橋渡しするクライア
 
 ## 関連記事
 
+- [「後続対応をお願いします」がAIには実装許可に聞こえた日 ― ミチナリ開発のヒヤリ・ハット](/HomePage/ja/blog/20270113-michinari-ai-agent-incident-lessons/) — 同じ「AIに任せる範囲と人間が確認する境界線」というテーマを、別プロダクトの無断実装事故で振り返った記事
 - [「テスト工程が消滅した」— AI駆動開発 vs 従来開発を全工程で比較してみた](/HomePage/ja/blog/20260410-ai-driven-development/) — AIと二人三脚で開発を進めるバイブコーディングの実績データ
 - [Qiita CLI × Claude Code で記事管理を自動化 — 記事IDの罠と仕組み化の教訓](/HomePage/ja/blog/20260421-qiita-cli-automation/) — AIツールとローカル環境をつなぐ別の自動化事例
 - [「作っては使わない」を繰り返していた私が、運用コスト0円でアプリを公開できるようになった話](/HomePage/ja/blog/20260427-zero-cost-and-claude-code/) — Claude Codeとの出会いが開発スタイルを変えた原点

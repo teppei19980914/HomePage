@@ -90,8 +90,7 @@ Most knowledge-management tools are good at *storing* data — and bad at *using
 
 Tasukiba aims to change that structure by **surfacing past assets at the right moment**, using **semantic search** instead of plain full-text.
 
-<details class="faq-item">
-<summary>The world we're trying to reach</summary>
+### The world we're trying to reach
 
 What we actually want to build is this landscape:
 
@@ -101,8 +100,6 @@ What we actually want to build is this landscape:
 Once the time burnt on firefighting and information searching comes back, attention can finally turn from *yourself* to *the organization around you* — to mentoring people, to building psychological safety. Supporting that shift is, we believe, Tasukiba's mission.
 
 We also want this service to be a **"third place"** — alongside home and work.
-
-</details>
 
 <details class="faq-item">
 <summary>Three years from now — what we want for you</summary>
@@ -121,8 +118,7 @@ Choosing to "graduate" mid-way to your own next step is a perfectly good outcome
 
 </details>
 
-<details class="faq-item">
-<summary>The direction Tasukiba is heading</summary>
+### The direction Tasukiba is heading
 
 These are the values Tasukiba holds dear. If they resonate with you, that means a lot.
 
@@ -152,8 +148,6 @@ This is not just a slogan. Concretely, we want to grow these four into **operati
 - **See people off when they graduate, with a smile** — leaving isn't a "drop-out"; it's "graduation to the next step," and we honor it
 
 Making the 5th item one we **genuinely live by** is, we believe, the foundation that lets Tasukiba's developer community last.
-
-</details>
 
 <details class="faq-item">
 <summary>There's more than one way to contribute</summary>
@@ -352,19 +346,15 @@ Even as "a small project," here is how large it actually is, in numbers (measure
 <details class="faq-item">
 <summary>10. Architecture layers</summary>
 
-```
-Browser
-  ↓ HTTPS
-Netlify (Next.js)
-  ├─ Middleware (auth / RBAC)
-  ├─ Route Handlers / Server Actions
-  ├─ Service Layer  ← business logic lives here
-  └─ Prisma + pg adapter
-  ↓ Pooler (transaction mode)
-Supabase PostgreSQL
-  (extensions: pgvector, pg_trgm)
-  ↓ External APIs
-Brevo (email) / Voyage AI (embedding) / Anthropic (LLM)
+```mermaid
+flowchart TD
+    A["Browser"] -->|HTTPS| B["Netlify (Next.js)"]
+    B --> C["Middleware (auth / RBAC)"]
+    C --> D["Route Handlers / Server Actions"]
+    D --> E["Service Layer (business logic)"]
+    E --> F["Prisma + pg adapter"]
+    F -->|Pooler| G["Supabase PostgreSQL<br/>(pgvector, pg_trgm)"]
+    E --> H["Brevo / Voyage AI / Anthropic"]
 ```
 
 > Splitting "Middleware → Service → Prisma" is about making each layer's responsibility clear. "Reject unauthenticated visitors" → Middleware. "Project state-transition rules" → Service. "Actual DB ops" → Prisma.

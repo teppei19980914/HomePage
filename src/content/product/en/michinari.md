@@ -21,6 +21,13 @@ order: 1
 
 The name comes from a phrase Japanese car navigation systems use — "continue along the road" (michinari ni susunde kudasai). It carries two meanings: you can reach your destination just by following the path shown to you, and that path redraws itself the moment your situation changes. The story behind why I built it is in [Why I Built Michinari](/HomePage/en/blog/20260831-michinari-story/).
 
+```mermaid
+flowchart LR
+    A["Daily logs"] --> B["AI analyzes"]
+    B --> C["Plan re-drawn"]
+    C --> A
+```
+
 ## Three goal types, one app
 
 You register goals under three different types, and the screen adapts to each one — so you can manage very different kinds of effort side by side.
@@ -34,6 +41,7 @@ Register the exam date and materials, and it calculates **today's workload** aut
 - You can pre-designate rest days that are never treated as "slacking off"
 - After the exam, register the pass/fail result and score, and AI traces back through your daily logs to analyze **why you got that result**
 - Terms you want to remember go into a **flashcard deck** (bulk paste from Excel supported). Quiz yourself with flip cards, typed input, or four-choice questions, on your own schedule
+- For exams like the **PMP** (Project Management Professional — an international project-management certification) that ask you to read a situation and pick the best response, the flashcard deck also supports **situational cards** — a scenario, a question, the best response, and an explanation
 
 The mechanics behind a plan that never collapses are detailed in [Why Michinari's Exam Schedule Never Piles Up](/HomePage/en/blog/20260903-michinari-adaptive-study-plan/).
 
@@ -65,15 +73,24 @@ The design that hands drafting to AI while keeping the final call with you is co
 | --- | --- |
 | Home screen | See today's tasks, progress, and anything that needs attention at a glance |
 | Calendar | View logged days, rest days, and exam dates color-coded by month |
+| Daily log | Log the day's progress and reflect on it in conversation with AI. One tap marks even a "did nothing today" day as logged |
+| Schedule (Gantt chart) | Line up each goal's work items by plan and actual progress on a Gantt chart |
+| Goal consultation chat | Ask an AI, based on everything you've logged, where you stand and what to do next — the conversation keeps its context |
 | Spaced-repetition quiz (exam & reading) | AI builds quizzes from your logs and flashcards and serves a few "today's review" questions on the home screen |
+| Recap themes (exam & reading) | Understanding you've logged accumulates by theme across weeks, so you can look back at it systematically |
+| Attachments | Register PDFs like past exams or work documents as reference material for daily AI feedback and the goal consultation chat |
+| Roadmap | Visualize start, current position, and goal as an illustration specific to each goal type — a mountain for exams, a road for reading, footprints for work |
 | Milestone celebrations | A character celebrates with you when logs hit a milestone — streaks, books finished, exam progress, and more |
+| On this day | The dashboard occasionally surfaces what you logged on the same day a year, half a year, or a month ago |
 | Analytics | Review your accumulated progress as charts and lists, tailored to each goal type |
 | Export | Export your records as a readable document, including an option to share with personal details redacted |
+| Recap summary & share card | Bundle your logging streak and milestones into a single card, saved or copied as an image |
+| Help AI assistant | Ask a dedicated AI assistant how to use the app |
 | Data management | Back up and restore all your records at once |
 
 ## AI features and privacy
 
-Daily feedback, plan revision suggestions, pass/fail cause analysis, reading completion reports, report drafts — these AI features become available once you connect to "NewtonX," an internal AI platform. Without that setup, the core features (logging, viewing, calendar, analytics, flashcards, spaced-repetition quizzes) still work exactly the same.
+Daily feedback, plan revision suggestions, pass/fail cause analysis, reading completion reports, report drafts, spaced-repetition quiz generation, the goal consultation chat, and the help AI assistant — these AI features become available once you connect to "NewtonX," an internal AI platform. Without that setup, the core features (logging, viewing, calendar, analytics, and self-quizzing with flashcards via flip cards, typed input, or four-choice questions) still work exactly the same.
 
 Your records are stored **only on your PC** and are never sent to any external server. An internet connection is only needed when you use an AI feature.
 
@@ -112,6 +129,18 @@ No installer is required, and uninstalling is just deleting the `Michinari` fold
 | Backend | Python 3.12+ / FastAPI / SQLAlchemy 2.0 / Alembic |
 | Frontend | TypeScript / Vite / React 19 / Tailwind CSS 4 |
 | Distribution | Packaged as a Windows executable (`.exe`) |
+
+<details>
+<summary>Glossary: what each piece of the tech stack does</summary>
+
+- **FastAPI**: A Python web framework — the foundation for the app's server-side code
+- **SQLAlchemy / Alembic**: A library for working with the database, plus a tool that manages changes to its structure over time
+- **TypeScript**: JavaScript with type-checking added — the language the screens are written in
+- **Vite**: A development tool that bundles the front-end code into a form the browser can run
+- **React**: A library for building the screens (UI)
+- **Tailwind CSS**: A tool for styling how the screens look
+
+</details>
 
 ## Need help?
 

@@ -31,8 +31,11 @@ YumeHashi is designed to combine two things in a single app: **a trigger to take
 
 ## Three Steps to Turn Dreams into Action
 
-```
-Write down → Break down → Keep going → (loop)
+```mermaid
+flowchart LR
+    A["Write down"] --> B["Break down"]
+    B --> C["Keep going"]
+    C -.loop.-> A
 ```
 
 | Step | What you do |
@@ -116,6 +119,19 @@ The rest of this page covers the tech stack and key design decisions — for tho
 | Theme | Catppuccin (Mocha / Latte) |
 | CI/CD | GitHub Actions → GitHub Pages |
 
+<details>
+<summary>Glossary: what each piece of the tech stack does</summary>
+
+- **Flutter / Dart**: Google's toolkit (and its language) for building mobile, web, and desktop screens from one codebase
+- **Riverpod**: Manages the app's state — the current value of its data
+- **Drift ORM / SQLite**: The on-device database (SQLite) and a library (Drift) that makes it easy to work with from Dart
+- **go_router**: Manages navigation between screens (routing)
+- **Firebase**: Google's cloud platform — used here for login (Auth) and data sync (Firestore)
+- **fl_chart**: A library for drawing graphs and charts
+- **CI/CD**: Automatically checks and publishes code changes (GitHub Actions → GitHub Pages)
+
+</details>
+
 ### Key Design Decisions
 
 - **Local-first**: Drift (SQLite) keeps the app working offline; cloud sync is supplementary
@@ -128,3 +144,5 @@ The rest of this page covers the tech stack and key design decisions — for tho
 YumeHashi is currently closed to new sign-ups. The product I am now building and running as my main focus is **[Michinari, a study-planning app](/HomePage/en/product/michinari/)**, a Windows app that re-plans your certification study, reading, and work goals with AI every day.
 
 In between, I also built and ran **[Tasukiba, an AI operations secretary](/HomePage/en/product/tasukiba/)**, but that service has since ended. Its source code remains public in the [GitHub repository](https://github.com/teppei19980914/BusinessManagementPlatform) as a portfolio piece.
+
+The story behind why I built YumeHashi is covered in [From "YumeLog" to "YumeHashi": A Bridge to Reality](/HomePage/en/blog/20260408-yumehashi-story/).

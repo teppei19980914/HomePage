@@ -5,7 +5,7 @@ order: 1
 group: direction
 ---
 
-Behind these words sits another keyword: **a society of high psychological safety**.
+In short, what I am working toward is **a society of high psychological safety, where anyone can hold a dream, speak it aloud, and pursue it**. Behind these words sits another keyword: **a society of high psychological safety**.
 
 In my student years I held no dream, found no hope in the future, and spent my days as wasted time. Then, through reading and through meeting my partner, I found my own dream — the things I want to do — and began to live my own life vividly. In other words, by holding a dream, I gained the sense that **I could steer my own life**.
 

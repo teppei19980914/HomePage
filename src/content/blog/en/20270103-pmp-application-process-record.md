@@ -7,7 +7,7 @@ tags: ["PMP", "Certifications", "Project Management", "Career", "Audit Prep"]
 
 My PMP (Project Management Professional) application got approved — something I mentioned briefly in [my 2026 year-in-review](/HomePage/en/blog/20261231-2026-year-in-review/). The application itself turned out to be harder than I expected, well before any exam studying started, so here's a record of what I actually did.
 
-Starting point: a four-year bachelor's degree, four projects led as PM, PL, or team lead, and the 35-hour training requirement already completed on Udemy. Fees and screens here reflect what I saw in December 2026 — check PMI's own site for anything current before you apply.
+Starting point: a four-year bachelor's degree, four projects led as PM, PL, or team lead, and the 35-hour training requirement already completed on Udemy. Fees and screens here reflect what I saw in December 2026 — check the site of PMI (Project Management Institute, the nonprofit that runs the PMP exam) for anything current before you apply.
 
 ## The overall flow
 
@@ -30,7 +30,7 @@ From my first submission (Dec 13) to resubmission (Dec 23), approval, payment, a
 
 The application states it plainly: experience has to be led, not just participated in, and overlapping periods don't stack. With a bachelor's degree, you need **36 non-overlapping months of leadership experience** completed within the last 10 years. If two projects overlap, that overlap counts once, not twice.
 
-I went through my work history and kept only four projects where I was PM, PL, or team lead, with no overlapping dates: an RPA rollout for sales admin work, a unit-test automation rollout, a second RPA rollout for invoicing, and a phased handover of settlement work — 38 months total. I dropped a project where my role was just engineer, and excluded the stretch of another project before I was promoted from developer to PL, since only the months after that promotion counted as "leading." I aimed a few months above the 36-month minimum on purpose, so one rejected project in an audit wouldn't drop me below it.
+I went through my work history and kept only four projects where I was PM, PL, or team lead, with no overlapping dates: an RPA (Robotic Process Automation — software that takes over repetitive manual work) rollout for sales admin work, a unit-test automation rollout, a second RPA rollout for invoicing, and a phased handover of settlement work — 38 months total. I dropped a project where my role was just engineer, and excluded the stretch of another project before I was promoted from developer to PL, since only the months after that promotion counted as "leading." I aimed a few months above the 36-month minimum on purpose, so one rejected project in an audit wouldn't drop me below it.
 
 Each project summary needed objective, role, contributions, and outcomes, written as 100+ words of plain fact. I ran these through AI for editing, but didn't take every suggestion. A note that a promotion or raise is a personal result, not a project outcome, I accepted and rewrote around. Suggestions to add mentions of "risk management" I never actually did, or to pad the word count past 200, I rejected — padding with things that didn't happen isn't worth the risk at audit time.
 

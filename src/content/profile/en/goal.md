@@ -19,7 +19,7 @@ I want to keep learning the high-demand combination of "Cloud × AI × Security"
 
 - **Widen full-stack range** — Building on .NET / SQL Server in current work, feed back into work the territory I built in personal dev (Astro / TypeScript / Flutter).
 - **Keep operating personal-dev products** — Operate YumeHashi / Defrago / HomePage at zero cost, sustainably. Polish "designs that can be operated continuously" instead of new features.
-- **Anchor the foundation in certifications** — On top of those already taken (Applied IT / OSS-DB / LPIC / Python practical exam, etc.), challenge upper-level AWS / Azure certifications.
+- **Anchor the foundation in certifications** — On top of those already taken (Applied IT / OSS-DB [a database-engineer certification] / LPIC [a Linux-engineer certification] / Python practical exam, etc.), challenge upper-level AWS / Azure certifications.
 
 ## Mid-term Goals (2028 ~ 2040)
 

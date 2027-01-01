@@ -16,7 +16,7 @@ order: 2
 
 Working memory is severely limited. As long as unprocessed tasks occupy that memory, your true creative capacity stays out of reach.
 
-**Defrago** is a GTD task-management app that writes everything in your head into safe external storage and guides your brain into flow.
+**Defrago** is a **GTD** (Getting Things Done — David Allen's method of writing down everything on your mind, then clearing your head before acting) task-management app that writes everything in your head into safe external storage and guides your brain into flow.
 
 > **Defrago** = Defragment + Go
 > Sort the scattered thinking, then act on it immediately.
@@ -31,8 +31,12 @@ Working memory is severely limited. As long as unprocessed tasks occupy that mem
 
 ## The 4 GTD Phases
 
-```
-Capture → Clarify → Engage → Review → (loop)
+```mermaid
+flowchart LR
+    A["Capture"] --> B["Clarify"]
+    B --> C["Engage"]
+    C --> D["Review"]
+    D -.loop.-> A
 ```
 
 | Phase | What you do |
@@ -75,7 +79,7 @@ Step 6    Identify the next action
 
 ## Redesigned Around Essentialism (v2.0.0)
 
-Defrago v2.0.0 adopted **essentialism** — strip out complexity, focus on what is essential.
+Defrago v2.0.0 adopted **essentialism** (Greg McKeown's philosophy of focusing only on the vital few things that matter) — strip out complexity, focus on what is essential.
 
 | Feature | v1 | v2 (Essentialism) |
 |------|-----|-------|
@@ -173,6 +177,22 @@ src/defrago/
 | Quality | ruff + mypy (strict) |
 | Deploy | Docker + Render + Neon PostgreSQL |
 
+<details>
+<summary>Glossary: what each piece of the tech stack does</summary>
+
+- **FastAPI**: A Python web framework — the foundation for the server-side code
+- **Jinja2 / HTMX**: A template engine that builds HTML screens, paired with a library that updates parts of a page without a full reload
+- **PostgreSQL / SQLite**: The databases that store data — PostgreSQL (feature-rich) in production, SQLite (lightweight) in development
+- **SQLAlchemy**: A library for working with the database from Python
+- **bcrypt**: A way to turn passwords into a secure, irreversible form (hashing) before storing them
+- **pytest / httpx**: Tools for writing automated tests
+- **ruff / mypy**: Tools that automatically catch style mistakes and type errors in the code
+- **Docker / Render / Neon PostgreSQL**: A way to package the app to run anywhere (Docker), and the cloud services that host and run it
+
+</details>
+
 ## Another product by the same developer
 
 Once personal task management clears your head, the next challenge is handling work and knowledge at the team and project level. I built and ran **[Tasukiba, an AI operations secretary](/HomePage/en/product/tasukiba/)** to remember past projects, knowledge, issues, and retrospectives and deliver what you needed through semantic search, but that service has since ended. If you're curious about the design and implementation, the source code remains public in the [GitHub repository](https://github.com/teppei19980914/BusinessManagementPlatform).
+
+If you want to manage study, reading, and work plans instead, see **[Michinari](/HomePage/en/product/michinari/)**, a study-management app where AI re-plans your day for you. How I got Defrago published at zero operating cost is covered in [From Built-and-Never-Used to Three Apps at Zero Cost](/HomePage/en/blog/20260427-zero-cost-and-claude-code/).

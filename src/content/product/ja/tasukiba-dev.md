@@ -90,8 +90,7 @@ audience: "developer"
 
 たすきばは、**意味検索（semantic search）** によって過去の資産を最適なタイミングで **掘り起こす** ことで、この構造そのものを変えていきたいサービスです。
 
-<details class="faq-item">
-<summary>私たちが目指している景色</summary>
+### 私たちが目指している景色
 
 私たちが作りたい未来は、こんな景色です。
 
@@ -101,8 +100,6 @@ audience: "developer"
 炎上対応や情報検索に追われない時間が戻ってくれば、視点を **自分から、所属する組織へ** 向けられるようになる。人材育成や心理的安全性の向上に注力できる状態 —— それを支援することが、たすきばの使命だと考えています。
 
 そしてこのサービスは、家庭と職場に加えての **「第三の居場所」** でもありたいと思っています。
-
-</details>
 
 <details class="faq-item">
 <summary>3 年後、あなた自身に起きてほしいこと</summary>
@@ -121,8 +118,7 @@ audience: "developer"
 
 </details>
 
-<details class="faq-item">
-<summary>たすきばの方向性</summary>
+### たすきばの方向性
 
 たすきばが大切にしている価値観です。共感していただけたら、本当に嬉しいです。
 
@@ -152,8 +148,6 @@ audience: "developer"
 - **卒業する人を、笑顔で見送る** — 離れることは「離脱」ではなく「次のステップへの卒業」。コミュニティの誇りとして見送ります
 
 この 5 つ目を **本気で守れる場所** にすることが、たすきば開発コミュニティを長く続けるための、いちばんの土台だと考えています。
-
-</details>
 
 <details class="faq-item">
 <summary>関わり方は一つじゃない</summary>
@@ -352,19 +346,15 @@ audience: "developer"
 <details class="faq-item">
 <summary>10. アーキテクチャ層構造</summary>
 
-```
-Browser
-  ↓ HTTPS
-Netlify (Next.js)
-  ├─ Middleware (認証・RBAC)
-  ├─ Route Handlers / Server Actions
-  ├─ Service Layer  ← ビジネスロジックはここに集約
-  └─ Prisma + pg adapter
-  ↓ Pooler (Transaction mode)
-Supabase PostgreSQL
-  (拡張: pgvector, pg_trgm)
-  ↓ 外部 API
-Brevo (メール) / Voyage AI (embedding) / Anthropic (LLM)
+```mermaid
+flowchart TD
+    A["Browser"] -->|HTTPS| B["Netlify (Next.js)"]
+    B --> C["Middleware（認証・RBAC）"]
+    C --> D["Route Handlers / Server Actions"]
+    D --> E["Service Layer（ビジネスロジック）"]
+    E --> F["Prisma + pg adapter"]
+    F -->|Pooler| G["Supabase PostgreSQL<br/>(pgvector, pg_trgm)"]
+    E --> H["Brevo / Voyage AI / Anthropic"]
 ```
 
 > 「Middleware → Service → Prisma」と層を分けるのは、それぞれの責任を明確にするためです。「ログインしてない人を弾く」処理は Middleware、「プロジェクトの状態遷移ルール」は Service、「実際の DB 操作」は Prisma、と役割が分担されています。
@@ -460,7 +450,7 @@ Brevo (メール) / Voyage AI (embedding) / Anthropic (LLM)
 
 [須山 哲平](/HomePage/ja/profile/) と申します。本業はソフトウェア開発で、品質保証やテスト設計の経験を経て、いまは個人でこのサービスを育てています。
 
-「失敗を報告したら、ありがとうと返ってくる」 —— そんな職場やコミュニティに、自分自身が長く憧れてきました。たすきば開発コミュニティを、その理想の場所に育てていきたいと思っています。
+「失敗を報告したら、ありがとうと返ってくる」 —— そんな職場やコミュニティに、私自身が長く憧れてきました。たすきば開発コミュニティを、その理想の場所に育てていきたいと思っています。
 
 サービスを育てる中で、私自身もまだまだ育つ余地のある一人です。**「教える / 教わる」の固定関係ではなく、「お互いに育つ」関係** を、一緒に作っていきましょう。
 

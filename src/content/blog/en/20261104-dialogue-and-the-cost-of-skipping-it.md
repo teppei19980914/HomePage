@@ -5,11 +5,17 @@ date: 2026-11-04
 tags: ["psychological safety", "dialogue", "one-on-ones", "team building", "management"]
 ---
 
-[Last time](/HomePage/en/blog/20261031-gratitude-before-feedback/), I wrote about adding "thank you" to everyday conversation. The second half of our internal workshop's hands-on session covered the other pillar: dialogue. Again, this leans on what actually happened or what I've seen happen on the ground, more than research or books.
+**The short version: pooling a team's wisdom through dialogue only works on a foundation of "thank you."** Without it, even correct proposals and criticism land as an attack, and the person who spoke up can end up isolated or facing secondary harm. [Last time](/HomePage/en/blog/20261031-gratitude-before-feedback/), I wrote about adding "thank you" to everyday conversation. The second half of our internal workshop's hands-on session covered the other pillar: dialogue. Again, this leans on what actually happened or what I've seen happen on the ground, more than research or books. The [slide deck covering both halves of the hands-on session (PDF)](https://github.com/teppei19980914/PublicRepository/raw/main/6.%20Docments/%E5%BF%83%E7%90%86%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC_%E8%B3%87%E6%96%99_%E5%AE%9F%E8%B7%B5%E7%B7%A8.pdf) is public too, if you're curious (in Japanese).
 
 ## Conversation and dialogue aren't the same thing
 
 The workshop framed it this way: conversation is an exchange of information and business — once the matter is settled, you're done. Dialogue is an exchange of thinking, background, and feelings, where the goal is mutual understanding. Mixing a little dialogue into everyday conversation is enough.
+
+```mermaid
+flowchart LR
+    A["Conversation<br/>exchange of info & business"] -->|goal| A2["the matter is settled"]
+    B["Dialogue<br/>exchange of thinking, background, feelings"] -->|goal| B2["mutual understanding"]
+```
 
 The premise behind dialogue, as I hold it, is not assuming that what I see is simply reality. My own view is filtered through my own values — it's one lens, not the world as it is. So I start by asking how the other person sees it.
 
@@ -42,6 +48,13 @@ The starting point: three team members who weren't close to begin with — a str
 The damage didn't stop with the people directly involved, either. Frustration spilled onto other members working alongside them, and meetings meant to resolve things turned into venting sessions about everyone else, with no end in sight — a form of secondary harm.
 
 What was missing, in my view, wasn't any one person's fault. The side receiving the feedback had no opening line of "thank you" to acknowledge it with — so the proposals, however correct, landed as an attack. The side offering it, meanwhile, never asked about the others' thinking or background — so it came across as one-sided criticism rather than a healthy exchange. In short, both "thank you" and "dialogue" were missing. Improvement ideas are genuinely valuable to a team — but whether they actually help depends entirely on whether there's a foundation to receive them, and dialogue to carry them.
+
+<details>
+<summary>Glossary: what is psychological safety?</summary>
+
+The shared belief that a team is safe for interpersonal risk-taking — that speaking up with an opinion or concern won't get you shut down or penalized. Google's Project Aristotle made it known as the single biggest factor behind high-performing teams.
+
+</details>
 
 ## Takeaways
 

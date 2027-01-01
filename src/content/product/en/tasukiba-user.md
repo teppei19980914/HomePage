@@ -266,6 +266,15 @@ For all users — individuals and companies alike — the following security fea
 
 **Vulnerability reports**: If you find a vulnerability, please contact us via GitHub Security Advisory (preferred) or `teppei09141998@gmail.com`. We follow a Coordinated Disclosure policy (see the [Security report](#security) section for the full reporting channels).
 
+<details class="faq-item">
+<summary>Glossary: security-feature abbreviations</summary>
+
+- **MFA (multi-factor authentication)**: Logging in with a second proof of identity in addition to your password, such as a code from a phone app
+- **TOTP**: One way MFA works — a phone authenticator app (like Google Authenticator) generates a 6-digit code that changes every 30 seconds
+- **RBAC (role-based access control)**: What you can see and do is decided by your *role*, not by who you are individually
+
+</details>
+
 </details>
 
 <details class="faq-item" id="security">
@@ -289,7 +298,7 @@ A summary of the items most frequently asked when evaluating Tasukiba for corpor
 
 | Item | Current status |
 |---|---|
-| **Contract form** | Online sign-up + terms-of-service consent. If you need a separate contract (NDA / DPA / etc.), please reach out via [Contact](/HomePage/en/contact/) |
+| **Contract form** | Online sign-up + terms-of-service consent. If you need a separate contract (NDA — non-disclosure agreement / DPA — data processing agreement / etc.), please reach out via [Contact](/HomePage/en/contact/) |
 | **Data residency** | Data is stored in **ap-northeast-1 (Tokyo region)** |
 | **Cross-border transfer to AI services** | When proactive suggestions and semantic search run, data is sent to Anthropic (US) / Voyage AI (US). Both are configured so your data is **not used for training** (see FAQ Q15) |
 | **Payment methods** | Bank transfer (invoiced) and credit card payment (via Stripe) both supported |

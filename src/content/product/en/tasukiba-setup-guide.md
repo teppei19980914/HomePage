@@ -33,17 +33,23 @@ These three terms come up again and again on this page. A quick mental picture n
 
 | Word | What is it? | When do you use it? |
 |---|---|---|
-| **Organization ID** | A short alphanumeric "name tag" that identifies your organization (e.g., `my-company`). **You decide this yourself at sign-up.** | **Every time you log in.** Think of it like an employee badge number. |
+| **Organization ID** | A numeric ID that identifies your organization (e.g., `100001`). **The system assigns this automatically after sign-up** and sends it to you by email. | **Every time you log in.** Think of it like an employee badge number. |
 | **Password** | Your personal secret. | Every time you log in. |
 | **Recovery codes** | A set of **10 one-time secret codes** used if you forget your password. | When recovering a forgotten password. Each code disappears after one use. |
 
-> **The organization ID is especially important.** Once chosen, it cannot be changed. Pick something readable and memorable.
+> **The organization ID is especially important.** The system assigns it automatically and it cannot be changed afterward, so please keep the notification email somewhere safe.
 
 ---
 
 ## The three steps at a glance
 
 It only takes three steps to reach your first login.
+
+```mermaid
+flowchart LR
+    A["① Sign up"] --> B["② Set your password"]
+    B --> C["③ Log in"]
+```
 
 | Step | What you do | Approx. time |
 |---|---|---|
@@ -69,11 +75,8 @@ First, enter information about your organization.
 
 - **Display tenant name**
   The name that will appear across the service — e.g., "Sample Inc.", "Planning Department". Anything recognizable to your team is fine.
-- **Organization ID**
-  The short alphanumeric "name tag" we mentioned earlier. Example: `my-company`.
-  - **Allowed characters**: lowercase letters (a–z), digits (0–9), hyphen (-) only
-  - **Length**: 3 to 60 characters
-  - **You cannot change this later.** If you're unsure, jot it down on paper before typing it in.
+
+> **You don't enter an organization ID here.** After sign-up completes, the system automatically assigns one and sends it to you by email.
 
 ### 3. Fill in your billing details
 
@@ -169,7 +172,7 @@ Use the "Go to login" button from Step ②, or visit the service's URL directly.
 On the login screen, enter the following three items:
 
 - **Organization ID**
-  The ID you chose at sign-up. **It's printed in your email under "[Important] Organization ID".** Example: `my-company`
+  The ID automatically assigned to you at sign-up. **It's printed in your email under "[Important] Organization ID".** Example: `100001`
 - **Email**
   The "first administrator email" you entered at sign-up.
 - **Password**
@@ -202,10 +205,7 @@ Don't worry — most situations match one of the cases below.
 <details class="faq-item">
 <summary>"Organization ID is incorrect"</summary>
 
-- **Double-check the "[Important] Organization ID" block in your invitation email.** It's the value you chose at sign-up.
-- Make sure you've entered it with **lowercase letters, digits, and hyphens only**.
-  - Full-width characters (when Japanese input mode is on) won't work even if they look similar
-  - Uppercase letters (A–Z) are not allowed
+- **Double-check the "[Important] Organization ID" block in your invitation email.** It's the numeric ID automatically assigned to you at sign-up (e.g., `100001`).
 - Successfully-used IDs from this device appear as suggestions when you click the empty field.
 
 </details>

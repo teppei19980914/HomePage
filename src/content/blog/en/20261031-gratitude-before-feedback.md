@@ -5,7 +5,7 @@ date: 2026-10-31
 tags: ["psychological safety", "ryosuke ishii", "feedback", "team building", "internal workshop"]
 ---
 
-Following up on [the first session of our internal workshop](/HomePage/en/blog/20261015-psychological-safety-internal-seminar-recap/), I recently ran a second, hands-on session. Unlike the first, which leaned on research and books, this one centered on what I actually do as a leader of two teams — and what hasn't worked. All examples are generalized so no individual or organization can be identified.
+Following up on [the first session of our internal workshop](/HomePage/en/blog/20261015-psychological-safety-internal-seminar-recap/), I recently ran a second, hands-on session. Unlike the first, which leaned on research and books, this one centered on what I actually do as a leader of two teams — and what hasn't worked. All examples are generalized so no individual or organization can be identified. The slides from that session have gone through the same check and are public too — if you're curious, take a look at [the slide deck from the hands-on session (PDF)](https://github.com/teppei19980914/PublicRepository/raw/main/6.%20Docments/%E5%BF%83%E7%90%86%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC_%E8%B3%87%E6%96%99_%E5%AE%9F%E8%B7%B5%E7%B7%A8.pdf) (in Japanese).
 
 ## A leader doesn't have all the answers
 

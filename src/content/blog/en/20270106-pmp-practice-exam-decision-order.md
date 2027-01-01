@@ -38,10 +38,12 @@ I lined up what I thought at the time against PMI's reasoning, question by quest
 %%{init: {"themeVariables":{"xyChart":{"plotColorPalette":"#2F7FB8"}}}}%%
 xychart-beta horizontal
     title "Wrong Answers by Pattern (88 Total)"
-    x-axis ["1 Act before investigating", "2 Fix it with a rule", "3 Decide alone", "4 Wrong metric", "5 Loosen a constraint", "6 Skip change control", "7 Resolve it on the spot", "8 Misread the phase"]
+    x-axis ["1", "2", "3", "4", "5", "6", "7", "8"]
     y-axis "Questions" 0 --> 18
     bar [16, 10, 12, 11, 8, 8, 11, 12]
 ```
+
+Patterns 1–8 are detailed in the table below.
 
 | # | What I did in round one | What PMI expects | Count |
 |:-:|---|---|:-:|
@@ -109,6 +111,7 @@ If your certification score plateaus, try lining up your own reasoning against t
 
 ## Related Posts
 
+- [Does a Dot in a Vocab Notebook Ever Become a Line?](/HomePage/en/blog/20270109-michinari-point-line-plane-solid/) — why I picked the PMP as the next exam to put this to the test on
 - [PMP Application: 36 Months, Audit Prep, and One Mistake](/HomePage/en/blog/20270103-pmp-application-process-record/) — the application process that came before this round of practice exams
 - [Falling Behind Doesn't Break the Plan — Why Michinari's Exam Schedule Never Piles Up](/HomePage/en/blog/20260903-michinari-adaptive-study-plan/) — the same planning approach I'm reusing for round two
 - ["Black Box Thinking": Life's Too Short to Fail at Everything](/HomePage/en/blog/20260419-failure-science/) — where this habit of logging and analyzing failure started

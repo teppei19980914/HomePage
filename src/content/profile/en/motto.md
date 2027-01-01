@@ -16,6 +16,6 @@ In practice, I treasure these small accumulations:
 - **Write code or read a tech article every day** — never let a day be zero
 - **Verbalize the learnings** — write them on Qiita or the blog, forcing myself to confirm my own understanding
 - **Touch technology outside of work** — through personal dev, face problems I would not encounter at work
-- **Anchor the foundation with certifications** — Fundamental IT / Applied IT / LPIC / OSS-DB / AZ-900 / Python practical exam etc., taken patiently one after another
+- **Anchor the foundation with certifications** — Fundamental IT / Applied IT / LPIC [a Linux-engineer certification] / OSS-DB [a database-engineer certification] / AZ-900 [an entry-level Microsoft Azure certification] / Python practical exam etc., taken patiently one after another
 
 Trying to be perfect is unsustainable. By only ever asking, **"Am I 1% further than yesterday?"**, the accumulation eventually changes the view without me noticing. Not letting go of that feel — that is what practicing my motto looks like for me.

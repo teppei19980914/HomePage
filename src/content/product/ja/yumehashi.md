@@ -31,8 +31,11 @@ order: 3
 
 ## 3 ステップで、夢を行動に変える
 
-```
-書き出す → 分解する → 続ける → (循環)
+```mermaid
+flowchart LR
+    A["書き出す"] --> B["分解する"]
+    B --> C["続ける"]
+    C -.循環.-> A
 ```
 
 | ステップ | できること |
@@ -115,6 +118,19 @@ order: 3
 | テーマ | Catppuccin (Mocha / Latte) |
 | CI/CD | GitHub Actions → GitHub Pages |
 
+<details>
+<summary>用語解説：技術スタックの各語句について</summary>
+
+- **Flutter / Dart**: Google製の、1つのコードでスマホ・Web・デスクトップの画面を作れる開発基盤とその言語
+- **Riverpod**: アプリ内の状態（データの今の値）を管理する仕組み
+- **Drift ORM / SQLite**: 端末内にデータを保存するデータベース（SQLite）と、それをDartから扱いやすくするライブラリ（Drift）
+- **go_router**: 画面と画面の遷移（ルーティング）を管理する仕組み
+- **Firebase**: Google製のクラウドサービス。ここではログイン機能（Auth）とデータ同期（Firestore）に利用
+- **fl_chart**: グラフ・チャートを描画するライブラリ
+- **CI/CD**: コードの変更を自動でチェック・公開する仕組み（GitHub Actions → GitHub Pages）
+
+</details>
+
 ### 主要な設計判断
 
 - **ローカルファースト**: Drift（SQLite）でオフラインでも動作。クラウド同期は補助的役割
@@ -127,3 +143,5 @@ order: 3
 ユメハシは現在、新規受付を停止しています。いま私が主力として開発・運用しているのは、**[学習管理アプリ「ミチナリ」](/HomePage/ja/product/michinari/)** です。資格勉強・読書・仕事の計画をAIが日々引き直してくれる、Windows向けの個人開発アプリです。
 
 なお、この間に開発・運用していた [AI業務管理秘書「たすきば」](/HomePage/ja/product/tasukiba/) は運用を終了しました。ソースコードは [GitHub リポジトリ](https://github.com/teppei19980914/BusinessManagementPlatform) にてポートフォリオとして公開を継続しています。
+
+ユメハシを作った経緯は [『ユメログ』から『ユメハシ』へ — 夢と現実のあいだに、橋を架ける](/HomePage/ja/blog/20260408-yumehashi-story/) にまとめています。

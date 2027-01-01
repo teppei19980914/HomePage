@@ -41,6 +41,7 @@ You can find the app itself at [Michinari](/HomePage/en/product/michinari/). The
 
 ## Related posts
 
+- [Does a Dot in a Vocab Notebook Ever Become a Line?](/HomePage/en/blog/20270109-michinari-point-line-plane-solid/) — the "dot, line, plane, solid" metaphor behind the app, and where the goal consultation chat actually helped
 - [Everything Vanished Before I Hit 'y': Safety by Design](/HomePage/en/blog/20260829-vibe-coding-tool-safety-design/) — another product built on the same AI platform Michinari uses
 - [How I Went From "Build It, Never Use It" to Shipping Apps at Zero Operating Cost](/HomePage/en/blog/20260427-zero-cost-and-claude-code/) — the mindset behind continuing to build side projects
 - [The 1.01 Rule: What It Means to End Today at Your Best](/HomePage/en/blog/20260814-daily-one-percent-growth/) — accumulating progress through systems rather than willpower
